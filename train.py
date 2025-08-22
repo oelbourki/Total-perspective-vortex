@@ -7,8 +7,13 @@ import joblib
 import numpy as np
 from sklearn.model_selection import StratifiedKFold, cross_val_score
 
-from .data import epoch_motor_imagery, fetch_eegbci_subject, preprocess_raw, raw_from_files
-from .model import build_csp_lda_pipeline, epochs_to_Xy
+try:
+    from .data import epoch_motor_imagery, fetch_eegbci_subject, preprocess_raw, raw_from_files
+    from .model import build_csp_lda_pipeline, epochs_to_Xy
+except ImportError:
+    # Fallback when running as a script: python train.py
+    from data import epoch_motor_imagery, fetch_eegbci_subject, preprocess_raw, raw_from_files
+    from model import build_csp_lda_pipeline, epochs_to_Xy
 
 
 def parse_args() -> argparse.Namespace:

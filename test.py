@@ -7,8 +7,13 @@ import joblib
 import numpy as np
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 
-from .data import epoch_motor_imagery, fetch_eegbci_subject, preprocess_raw, raw_from_files
-from .model import epochs_to_Xy
+try:
+    from .data import epoch_motor_imagery, fetch_eegbci_subject, preprocess_raw, raw_from_files
+    from .model import epochs_to_Xy
+except ImportError:
+    # Fallback when running as a script: python test.py
+    from data import epoch_motor_imagery, fetch_eegbci_subject, preprocess_raw, raw_from_files
+    from model import epochs_to_Xy
 
 
 def parse_args() -> argparse.Namespace:
