@@ -1,8 +1,0 @@
-.vscode
-dataset.zip
-dataset/*
-.ipynb_checkpoints
-.mypy_cache
-.test
-models/*
-**/__pycache__
