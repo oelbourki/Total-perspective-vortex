@@ -1,142 +1,93 @@
-## Total Perspective Vortex — Functional Requirements (v2.1)
+### Total Perspective Vortex — Requirements and Functionalities
 
-### Purpose
-Design and implement a brain–computer interface (BCI) that classifies motor imagery EEG data using a machine learning pipeline in Python. The system must parse, preprocess, reduce dimensionality with a custom transformer integrated into scikit-learn, classify in near real time, and meet specified accuracy targets.
+Derived from `totalperspectivevortex.subject.pdf` (Version 2.1).
 
-### Scope
-- EEG dataset: PhysioNet motor imagery experiments (subjects perform or imagine hand/feet movements). Labels indicate task intervals.
-- Programming language: Python.
-- Libraries: MNE (EEG processing), scikit-learn (ML). NumPy/SciPy allowed for linear algebra (covariance, eigen, SVD).
+## Project goal
+- **Objective**: Build a Brain–Computer Interface (BCI) using EEG data and machine learning to infer which of two motor imagery/motion classes (A/B; e.g., hand vs feet) a subject is performing within a time window.
 
-### Definitions
-- **Event / epoch**: A labeled time window when the subject performs a task.
-- **Chunk**: A contiguous segment of EEG data passed to the pipeline (typically an epoch).
-- **Pipeline**: scikit-learn `Pipeline` combining preprocessing features, a custom dimensionality reduction transformer, and a classifier.
+## Core stack and libraries
+- **Language**: Python
+- **EEG processing**: `MNE`
+- **Machine learning**: `scikit-learn`
+- **Linear algebra utilities**: `NumPy` / `SciPy` (eigenvalues, SVD, covariance)
 
-## Functional Requirements
+## High-level objectives
+- **Process EEG data**: parsing and filtering
+- **Implement a dimensionality reduction algorithm**: e.g., PCA, ICA, CSP, CSSP; your own implementation integrated with sklearn
+- **Use sklearn Pipeline**: rely on `BaseEstimator` and `TransformerMixin` for custom transformers
+- **Classify a data stream in real time**: simulate streaming playback from file
 
-### Data Acquisition and Parsing
-- Load EEG recordings from PhysioNet using MNE.
-- Parse annotations/labels that mark task intervals (e.g., hand vs feet imagery).
-- Expose utilities to select subject(s), experiment/run type(s), and tasks for training and prediction.
+## Program structure (three phases)
 
-### Visualization (Exploration)
-- Provide a script/workflow to visualize:
-  - Raw EEG signals per channel for a selected subject/run.
-  - Post-filter signals for the same selection (before/after comparison).
-- Visualizations must help justify preprocessing choices.
+### V.1.1 Preprocessing, parsing, formatting
+- Parse EEG from PhysioNet using `MNE`.
+- Visualize raw signals.
+- Filter to keep useful frequency bands; visualize again post-filtering.
+- Choose and extract features for the pipeline input (e.g., per-channel, per-frequency power; spectral features via Fourier or wavelet transforms).
 
-### Preprocessing
-- Apply filtering to keep useful frequency bands relevant to motor imagery (e.g., mu/beta). The exact bands are up to the implementer, but must be justified and consistent.
-- Ensure consistent channel handling (EEG channels only; handle bad channels if applicable).
-- Optionally include re-referencing and resampling if justified. Document choices.
-- Segment continuous data into labeled epochs aligned with events.
-
-### Feature Engineering
-- Extract features per epoch suitable for classification.
-- Allowed feature examples (not exhaustive):
-  - Spectral power by frequency band and channel (via FFT or wavelet transform).
-  - Bandpower features in chosen bands (e.g., 8–12 Hz, 12–30 Hz), channel-wise.
-- Shape and dtype of features must be compatible with scikit-learn estimators.
-
-### Dimensionality Reduction (Core Implementation)
-- Implement a custom dimensionality reduction transformer and integrate it into scikit-learn:
-  - Conform to `BaseEstimator` and `TransformerMixin` interfaces.
-  - Provide `fit(X, y=None)` and `transform(X)`; optionally `fit_transform`.
-  - Expose hyperparameters via `get_params`/`set_params` for grid search and reproducibility.
-  - Produce a projection matrix W that performs a change of basis maximizing relevant variance/contrast.
-- Accepted algorithmic choices include (choose at least one and implement it):
-  - PCA, ICA, CSP, CSSP (CSP recommended for motor imagery EEG).
-- May use NumPy/SciPy for covariance estimation, eigenvalue/eigenvector calculations, and SVD.
-
-### Classifier
-- Use any suitable scikit-learn classifier (e.g., LDA, SVM, Logistic Regression, RandomForest).
-- Classifier must be part of the same `Pipeline` as the custom reducer.
-
-### End-to-End Pipeline
-- Construct an sklearn `Pipeline` in the following order (high-level):
-  1) Feature extraction step (from preprocessed epochs to feature vectors)
-  2) Custom dimensionality reduction transformer (implemented by the student)
-  3) Classifier
-- The pipeline must be the object evaluated with cross-validation and used for prediction.
-
-### Streaming Simulation (Playback)
-- Implement a playback mechanism that reads from file to simulate a live data stream.
-- Feed chunks/epochs sequentially to the pipeline for online prediction.
-- Enforce per-chunk prediction deadline: produce the class decision within 2 seconds after the chunk is sent into the pipeline.
+### V.1.2 Treatment pipeline
+- Build a processing pipeline including:
+  - **Dimensionality reduction transformer**: custom (e.g., CSP recommended for EEG; PCA/ICA/CSSP acceptable).
+  - **Classifier**: any suitable `scikit-learn` classifier.
+  - **Playback**: simulate a data stream by reading chunks from file.
+- Provide separate scripts:
+  - **Training** script.
+  - **Prediction** script operating on streamed chunks with end-to-end latency < 2s after chunk arrival.
 - Do not use `mne-realtime`.
+- Mandatory: implement using sklearn’s `Pipeline` and proper estimator/transformer APIs (`BaseEstimator`, `TransformerMixin`).
 
-### Training, Validation, and Testing
-- Evaluate the entire pipeline using `sklearn.model_selection.cross_val_score` (on the pipeline object).
-- Define and document the split strategy between Train, Validation, and Test sets.
-  - Avoid overfitting; use appropriate cross-validation and ensure Test data is strictly held out.
-- Performance target: achieve at least 60% mean accuracy on all subjects used in the Test set, across the six experiment types, using never-seen data.
-  - Report per-experiment accuracy and their mean across the six experiments for the evaluated subjects.
+### V.1.3 Dimensionality reduction implementation
+- Implement an algorithm yielding a projection matrix `W` to transform the data into features maximizing variance/information for classification.
+- **PCA**: determine basis components ordered by explained variance.
+- **CSP**: supervised projection maximizing class separability; preferred for EEG BCI.
+- Formalism:
+  - Events `{E_n}` with shape (channels × time).
+  - Flatten per-event to vector dimension d = channels × time; build X with shape (d × N).
+  - Goal: find `W` such that `W^T X = X_csp` (or `X_pca`, `X_ica`, …).
+- May use `NumPy`/`SciPy` functions to compute eigenvalues, singular values, and covariance estimates.
 
-### Command-Line Interface (CLI)
-- Provide a primary script (e.g., `mybci.py`) supporting at least:
-  - `train` mode: trains/evaluates and prints fold scores and overall `cross_val_score` on the pipeline.
-  - `predict` mode: runs playback on held-out data, prints per-epoch predictions with truth labels and equality flag, and prints final accuracy.
-- Example behaviors to mirror:
-  - Printing arrays of fold scores during training and the aggregated cross-validation score.
-  - During prediction, print per-epoch lines like: `epoch 00: [prediction] [truth] equal?` and a final `Accuracy: X.XXXX`.
-- Optionally support a mode that aggregates accuracy across experiments and multiple subjects, printing per-subject/per-experiment and overall means.
+### V.1.4 Train, validation, test
+- Use `cross_val_score` on the full processing pipeline to evaluate classification.
+- Define clear Train/Validation/Test splits; avoid overfitting; use consistent logic for different splits.
+- Achieve **≥ 60% mean accuracy** on all subjects used in Test data:
+  - Accuracy measured across the six experiment run types and on never-learned data.
+- You can choose subject(s) and task(s) for training/prediction.
+- Example CLI and outputs:
 
-## Non-Functional Requirements
+```bash
+python mybci.py 4 14 train
+# Example output (per-fold and mean):
+[0.6666 0.4444 0.4444 0.4444 0.4444 0.6666 0.8888 0.1111 0.7777 0.4444]
+cross_val_score: 0.5333
 
-### Performance and Latency
-- End-to-end per-chunk classification latency must be ≤ 2 seconds after the chunk reaches the pipeline.
-- Memory usage should be reasonable for typical workstation setups; no GPU dependency required.
+python mybci.py 4 14 predict
+# Example per-epoch output with truth and correctness, plus final accuracy
+```
 
-### Code Quality and API
-- Clear, readable, and well-structured Python code.
-- The custom transformer must be reusable and sklearn-compatible.
-- Use seeds/configuration to enable reproducibility where appropriate.
+## I/O and UX expectations
+- **Training**: print individual CV fold scores and overall `cross_val_score` mean.
+- **Prediction**: for each epoch/chunk print `[prediction] [truth] equal?` and final accuracy.
+- **Aggregate evaluation**: print mean accuracy per experiment across subjects, and grand mean.
 
-### Logging and Reporting
-- Provide informative console outputs matching the examples for train/predict.
-- Save or display summary metrics: per-fold CV scores, per-epoch correctness, per-experiment means, overall mean.
+## Constraints and guidance
+- Use sklearn `Pipeline`; custom transformers must subclass `BaseEstimator` and `TransformerMixin`.
+- Simulate streaming from file; do not use `mne-realtime`.
+- Implement your own dimensionality reduction (CSP recommended). You may prototype with existing sklearn/MNE components first.
+- Feature engineering likely involves spectral analysis (FFT or wavelets).
 
-### Visualization Artifacts
-- Scripts to display raw and filtered EEG for selected channels/subjects/runs.
-- Optional: plots to illustrate feature distributions or component projections.
+## Success criteria
+- Functional end-to-end pipeline:
+  - Data ingestion → preprocessing/filtering → feature extraction → custom dimensionality reduction → classifier → evaluation.
+- Real-time constraint: prediction latency **< 2s** after chunk arrival.
+- Quantitative metric: **≥ 0.60 mean accuracy** across required evaluations.
 
-## Deliverables
-- Python program(s) only (do not commit the dataset).
-- Code must be submitted via Git repository; only repository contents are graded.
-- Recommended top-level items:
-  - `mybci.py` (entry point with `train`/`predict` modes)
-  - Module(s) for preprocessing, feature extraction, custom reducer, classification, and evaluation
-  - This `REQUIREMENTS.md`
+## Bonus opportunities
+- Enhanced preprocessing via spectral dynamics (e.g., wavelet transforms).
+- Implement a custom classifier or additional custom pipeline steps.
+- Explore other datasets.
+- Advanced: implement your own eigendecomposition/SVD/covariance estimation robustly under noise and non-square shapes.
 
-## Evaluation Criteria
-- Correctness and completeness of the sklearn pipeline.
-- Functionality and integration of the custom dimensionality reduction component.
-- Ability to meet or exceed the 60% mean accuracy across experiments on held-out subjects.
-- Compliance with the 2-second per-chunk prediction deadline.
-- Quality of preprocessing, feature design, and justifications.
-- Code quality, clarity, and organization.
-
-## Bonus (Optional Enhancements)
-- Preprocessing improvements using spectral variation analyses (e.g., wavelet transforms) and advanced features.
-- Implement your own classifier or other custom pipeline steps beyond the reducer.
-- Support additional EEG datasets beyond the specified PhysioNet set.
-- Implement numerical methods from scratch: eigenvalue/SVD decompositions or covariance estimation robust to noise and non-square data (advanced/difficult).
-
-## Examples (Reference Behavior)
-- Training example (illustrative):
-  - `python mybci.py 4 14 train`
-  - Output:
-    - `[0.6666 0.4444 0.4444 0.4444 0.4444 0.6666 0.8888 0.1111 0.7777 0.4444]`
-    - `cross_val_score: 0.5333`
-- Prediction example (illustrative):
-  - `python mybci.py 4 14 predict`
-  - Output:
-    - `epoch 00:        [2]    [1] False`
-    - ...
-    - `Accuracy: 0.6666`
-- Aggregated evaluation (illustrative):
-  - `python mybci.py`
-  - Outputs per subject and experiment, then experiment-wise means and the overall mean (e.g., `Mean accuracy of 6 experiments: 0.6261`).
+## Turn-in
+- Submit via Git repository; only the Python program needs to be present in the repo (dataset excluded).
 
 

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from typing import Dict, Iterable, List, Tuple
+from typing import Dict, Iterable, List, Tuple, Optional
 
 import mne
 
@@ -21,11 +21,60 @@ def fetch_eegbci_subject(
     return file_paths
 
 
+def fetch_subject_paths(
+    dataset: str,
+    subject: int,
+    runs: Iterable[int],
+    data_dir: Optional[str] = None,
+) -> List[str]:
+    """
+    Generic dataset loader returning a list of file paths.
+
+    - dataset='eegbci': uses MNE EEGBCI loader
+    - dataset='bnci2014_001': tries MNE BNCI (if available) or loads local GDFs from data_dir
+    """
+    ds = (dataset or "eegbci").lower()
+    if ds == "eegbci":
+        return fetch_eegbci_subject(subject, runs)
+    if ds == "bnci2014_001":
+        # Prefer local dir with GDF files (A01T/E.gdf)
+        import os, glob
+        if data_dir:
+            subj_tag = f"A{int(subject):02d}"
+            patterns = [
+                os.path.join(data_dir, f"{subj_tag}*.gdf"),
+                os.path.join(data_dir, subj_tag, "*.gdf"),
+            ]
+            files: List[str] = []
+            for pat in patterns:
+                files.extend(sorted(glob.glob(pat)))
+            if files:
+                return files
+        # Try MNE BNCI if present in this environment
+        try:
+            from mne.datasets import bnci
+            # Not all MNE versions ship this API; if present, attempt use
+            # Fallback: raise to hit the except and error below
+            raise ImportError
+        except Exception:
+            raise RuntimeError(
+                "BNCI2014-001 requested but no local GDFs found and MNE BNCI loader unavailable. "
+                "Provide --data-dir pointing to downloaded GDF files."
+            )
+    raise ValueError(f"Unknown dataset: {dataset}")
+
+
 def raw_from_files(file_paths: Iterable[str]) -> mne.io.BaseRaw:
     """
-    Concatenate raw recordings given EDF file paths.
+    Concatenate raw recordings given EDF/GDF file paths.
     """
-    raws = [mne.io.read_raw_edf(path, preload=True, stim_channel="auto") for path in file_paths]
+    raws = []
+    for path in file_paths:
+        if str(path).lower().endswith(".gdf"):
+            r = mne.io.read_raw_gdf(path, preload=True, stim_channel="auto")
+        else:
+            r = mne.io.read_raw_edf(path, preload=True, stim_channel="auto")
+        raws.append(r)
     raw = mne.concatenate_raws(raws)
     return raw
 
@@ -34,7 +83,7 @@ def preprocess_raw(
     raw: mne.io.BaseRaw,
     l_freq: float = 8.0,
     h_freq: float = 30.0,
-    montage: str = "standard_1020",
+    montage: str = "standard_1005",
 ) -> mne.io.BaseRaw:
     """
     Basic preprocessing: set montage and band-pass filter to mu/beta (8–30 Hz).
@@ -43,6 +92,19 @@ def preprocess_raw(
     # Standardize EEGBCI channel names to match standard montages (e.g., remove trailing dots)
     try:
         mne.datasets.eegbci.standardize_names(raw)
+    except Exception:
+        pass
+    # Additional normalization: remove periods and normalize case to improve montage matching
+    try:
+        rename_map = {}
+        for ch in raw.ch_names:
+            new = ch.replace(".", "").strip()
+            # Keep case-insensitive matching; uppercase is fine with match_case=False
+            new = new.upper()
+            if new != ch:
+                rename_map[ch] = new
+        if rename_map:
+            raw.rename_channels(rename_map)
     except Exception:
         pass
     # Set standard montage; ignore channels without known positions (e.g., EOG)

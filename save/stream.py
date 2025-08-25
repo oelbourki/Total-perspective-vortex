@@ -8,11 +8,11 @@ import joblib
 import numpy as np
 
 try:
-    from .data import epoch_motor_imagery, fetch_eegbci_subject, preprocess_raw, raw_from_files
+    from .data import epoch_motor_imagery, fetch_eegbci_subject, preprocess_raw, raw_from_files, fetch_subject_paths
     from .model import epochs_to_Xy
 except ImportError:
     # Fallback when running as a script: python stream.py
-    from data import epoch_motor_imagery, fetch_eegbci_subject, preprocess_raw, raw_from_files
+    from data import epoch_motor_imagery, fetch_eegbci_subject, preprocess_raw, raw_from_files, fetch_subject_paths
     from model import epochs_to_Xy
 
 
@@ -31,6 +31,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--h-freq", type=float, default=30.0, help="High cutoff (Hz)")
     parser.add_argument("--tmin", type=float, default=-0.2, help="Epoch start (s)")
     parser.add_argument("--tmax", type=float, default=2.0, help="Epoch end (s)")
+    parser.add_argument("--dataset", type=str, default="eegbci", help="eegbci or bnci2014_001")
+    parser.add_argument("--data-dir", type=str, default="", help="Local data directory for alt dataset")
     parser.add_argument(
         "--sleep",
         type=float,
@@ -60,7 +62,7 @@ def main() -> None:
     print(f"Label map: {label_map}")
 
     print(f"Fetching EEGBCI subject {args.subject} runs {args.runs}…")
-    files = fetch_eegbci_subject(args.subject, args.runs)
+    files = fetch_subject_paths(args.dataset, args.subject, args.runs, data_dir=args.data_dir or None)
     print(f"Found {len(files)} files")
 
     print("Loading and concatenating raw…")

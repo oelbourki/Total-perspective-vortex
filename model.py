@@ -1,11 +1,15 @@
 from __future__ import annotations
 
-from typing import Tuple, Optional
+from typing import Tuple, Optional, List
 
 import numpy as np
 from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
 from sklearn.pipeline import Pipeline
 from sklearn.base import BaseEstimator, TransformerMixin
+from sklearn.preprocessing import StandardScaler
+from sklearn.svm import SVC
+from sklearn.linear_model import LogisticRegression
+import mne
 
 
 class EnsureFloat64Transformer(BaseEstimator, TransformerMixin):
@@ -142,6 +146,86 @@ def build_csp_lda_pipeline(
         ("ensure64", EnsureFloat64Transformer()),
         ("csp", csp),
         ("lda", lda),
+    ])
+    return pipeline
+
+
+class WaveletBandpowerTransformer(BaseEstimator, TransformerMixin):
+    """
+    Compute per-channel bandpower using Morlet wavelets.
+
+    Parameters
+    - sfreq: sampling frequency (Hz)
+    - bands: list of (fmin, fmax) tuples defining bands
+    - n_cycles: float or array for Morlet; defaults to 7.
+    - log: whether to log-transform bandpower features.
+
+    Input X shape: (n_epochs, n_channels, n_times)
+    Output shape: (n_epochs, n_channels * n_bands)
+    """
+
+    def __init__(
+        self,
+        sfreq: float,
+        bands: Optional[List[Tuple[float, float]]] = None,
+        n_cycles: float = 7.0,
+        log: bool = True,
+    ) -> None:
+        self.sfreq = float(sfreq)
+        self.bands = bands or [(8.0, 12.0), (12.0, 30.0)]
+        self.n_cycles = n_cycles
+        self.log = log
+
+    def fit(self, X: np.ndarray, y: np.ndarray | None = None):
+        return self
+
+    def transform(self, X: np.ndarray) -> np.ndarray:
+        X = np.asarray(X, dtype=np.float64)
+        # Build frequency grid per band and average power within band
+        band_features = []
+        for (fmin, fmax) in self.bands:
+            # Use a small freq grid within the band
+            freqs = np.linspace(fmin, fmax, num=5)
+            power = mne.time_frequency.tfr_array_morlet(
+                X,
+                sfreq=self.sfreq,
+                freqs=freqs,
+                n_cycles=self.n_cycles,
+                output="power",
+                n_jobs=1,
+            )  # shape: (n_epochs, n_channels, n_freqs, n_times)
+            # Average over time then over freqs within band
+            band_pow = power.mean(axis=-1).mean(axis=-1)  # (n_epochs, n_channels)
+            if self.log:
+                band_pow = np.log(band_pow + 1e-12)
+            band_features.append(band_pow)
+        feats = np.concatenate(band_features, axis=1)  # (n_epochs, n_channels * n_bands)
+        return feats
+
+
+def build_classifier(name: str):
+    name = (name or "lda").lower()
+    if name == "lda":
+        return LinearDiscriminantAnalysis()
+    if name == "svm":
+        return SVC(C=1.0, kernel="linear", probability=False, class_weight="balanced")
+    if name in ("logreg", "lr"):
+        return LogisticRegression(max_iter=200, class_weight="balanced")
+    raise ValueError(f"Unknown classifier: {name}")
+
+
+def build_wavelet_pipeline(
+    sfreq: float,
+    bands: Optional[List[Tuple[float, float]]] = None,
+    classifier: str = "lda",
+) -> Pipeline:
+    wbt = WaveletBandpowerTransformer(sfreq=sfreq, bands=bands)
+    clf = build_classifier(classifier)
+    pipeline = Pipeline([
+        ("ensure64", EnsureFloat64Transformer()),
+        ("wavelet", wbt),
+        ("scale", StandardScaler()),
+        ("clf", clf),
     ])
     return pipeline
 
