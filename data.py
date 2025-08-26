@@ -84,6 +84,7 @@ def preprocess_raw(
     l_freq: float = 8.0,
     h_freq: float = 30.0,
     montage: str = "standard_1005",
+    notch_freqs: Optional[List[float]] = None,
 ) -> mne.io.BaseRaw:
     """
     Basic preprocessing: set montage and band-pass filter to mu/beta (8–30 Hz).
@@ -109,6 +110,12 @@ def preprocess_raw(
         pass
     # Set standard montage; ignore channels without known positions (e.g., EOG)
     raw.set_montage(montage, match_case=False, on_missing="ignore")
+    if notch_freqs:
+        try:
+            raw.notch_filter(freqs=notch_freqs)
+        except Exception:
+            # Fallback silently if notch fails (e.g., unsupported picks)
+            pass
     raw.filter(l_freq=l_freq, h_freq=h_freq, fir_design="firwin")
     return raw
 
@@ -118,6 +125,8 @@ def epoch_motor_imagery(
     tmin: float = -0.2,
     tmax: float = 2.0,
     baseline: Tuple[float | None, float | None] | None = (None, 0.0),
+    decim: int = 1,
+    reject_eeg_uv: Optional[float] = None,
 ) -> Tuple[mne.Epochs, Dict[str, int]]:
     """
     Create epochs for left/right hand motor imagery.
@@ -151,6 +160,11 @@ def epoch_motor_imagery(
             "Could not find two MI classes (left/right). Check runs or annotations."
         )
 
+    # Optional artifact rejection (thresholds in microvolts converted to volts)
+    reject = None
+    if reject_eeg_uv is not None and reject_eeg_uv > 0:
+        reject = {"eeg": float(reject_eeg_uv) * 1e-6}
+
     epochs = mne.Epochs(
         raw,
         events=events,
@@ -161,6 +175,8 @@ def epoch_motor_imagery(
         picks="eeg",
         preload=True,
         on_missing="ignore",
+        decim=int(decim) if int(decim) > 1 else 1,
+        reject=reject,
     )
 
     # Re‑label to {0,1}: left=0, right=1 for downstream classifiers

@@ -26,11 +26,23 @@ except ImportError:
 RUNS_ALL: List[int] = [3, 4, 7, 8, 11, 12]
 
 
-def cmd_train(subject: int, runs: List[int], csp_components: int, cv_folds: int, pipeline_type: str, classifier: str, grid_search: bool, dataset: str, data_dir: str) -> Path:
+
+def cmd_train(subject: int, runs: List[int], csp_components: int, cv_folds: int, pipeline_type: str, classifier: str, grid_search: bool, dataset: str, data_dir: str,
+	l_freq: float = 8.0, h_freq: float = 30.0, montage: str = "standard_1005", tmin: float = -0.2, tmax: float = 2.0, baseline_start: float | None = None, baseline_end: float | None = 0.0,
+	notch: str = "", decim: int = 1, reject_eeg_uv: float | None = None, random_state: int = 42, n_jobs: int = -1) -> Path:
 	files = fetch_subject_paths(dataset, subject, runs, data_dir=data_dir or None)
 	raw = raw_from_files(files)
-	raw = preprocess_raw(raw, l_freq=8.0, h_freq=30.0)
-	epochs, _ = epoch_motor_imagery(raw, tmin=-0.2, tmax=2.0)
+	notch_freqs = []
+	if notch:
+		if notch.lower() in ("50", "60"):
+			notch_freqs = [float(notch)]
+		else:
+			try:
+				notch_freqs = [float(x) for x in notch.split(",") if x]
+			except Exception:
+				notch_freqs = []
+	raw = preprocess_raw(raw, l_freq=l_freq, h_freq=h_freq, montage=montage, notch_freqs=notch_freqs or None)
+	epochs, _ = epoch_motor_imagery(raw, tmin=tmin, tmax=tmax, baseline=(baseline_start, baseline_end), decim=decim, reject_eeg_uv=reject_eeg_uv)
 	X, y = epochs_to_Xy(epochs)
 
 	if pipeline_type == "wavelet":
@@ -38,35 +50,48 @@ def cmd_train(subject: int, runs: List[int], csp_components: int, cv_folds: int,
 	else:
 		pipeline = build_csp_lda_pipeline(n_components=csp_components)
 		if classifier and classifier.lower() != "lda":
-			# swap classifier at end
+			# swap classifier at end, add scaling for non-LDA
+			from sklearn.preprocessing import StandardScaler
 			clf = build_classifier(classifier)
-			steps = pipeline.steps
-			steps[-1] = ("clf", clf)
 			from sklearn.pipeline import Pipeline
-			pipeline = Pipeline(steps)
+			new_steps = [
+				("ensure64", pipeline.named_steps["ensure64"]),
+				("csp", pipeline.named_steps["csp"]),
+				("scale", StandardScaler()),
+				("clf", clf),
+			]
+			pipeline = Pipeline(new_steps)
 
 	# cross_val_score on the whole pipeline
 	from sklearn.model_selection import StratifiedKFold, cross_val_score
 
-	cv = StratifiedKFold(n_splits=cv_folds, shuffle=True, random_state=42)
+	cv = StratifiedKFold(n_splits=cv_folds, shuffle=True, random_state=random_state)
 
 	if grid_search:
 		from sklearn.model_selection import GridSearchCV
-		param_grid = {}
+		base = {}
 		if pipeline_type == "csp":
-			param_grid.update({
+			base.update({
 				"csp__n_components": [4, 6, 8],
+				"csp__reg": [None, 1e-3, 1e-2],
 			})
-		if classifier.lower() == "svm":
-			param_grid.update({"clf__C": [0.5, 1.0, 2.0]})
-		if classifier.lower() in ("logreg", "lr"):
-			param_grid.update({"clf__C": [0.1, 1.0, 10.0]})
-		search = GridSearchCV(pipeline, param_grid=param_grid or {"clf": [build_classifier(classifier)]}, cv=cv, scoring="accuracy", n_jobs=1)
+		param_grids = []
+		clf_name = (classifier or "lda").lower()
+		if clf_name == "lda":
+			param_grids = [
+				{**base, "lda__solver": ["svd"]},
+				{**base, "lda__solver": ["lsqr"], "lda__shrinkage": [None, "auto"]},
+			]
+		elif clf_name == "svm":
+			param_grids = [{**base, "clf__C": [0.5, 1.0, 2.0]}]
+		elif clf_name in ("logreg", "lr"):
+			param_grids = [{**base, "clf__C": [0.1, 1.0, 10.0]}]
+		search = GridSearchCV(pipeline, param_grid=param_grids or [{"clf": [build_classifier(classifier)]}], cv=cv, scoring="accuracy", n_jobs=n_jobs)
 		search.fit(X, y)
-		scores = cross_val_score(search.best_estimator_, X, y, cv=cv, scoring="accuracy", n_jobs=1)
+		scores = cross_val_score(search.best_estimator_, X, y, cv=cv, scoring="accuracy", n_jobs=n_jobs)
 		pipeline = search.best_estimator_
 	else:
-		scores = cross_val_score(pipeline, X, y, cv=cv, scoring="accuracy", n_jobs=1)
+		scores = cross_val_score(pipeline, X, y, cv=cv, scoring="accuracy", n_jobs=n_jobs)
 
 	# Match example output style
 	print(np.round(scores, 4))
@@ -79,7 +104,9 @@ def cmd_train(subject: int, runs: List[int], csp_components: int, cv_folds: int,
 	return model_path
 
 
-def cmd_predict_stream(subject: int, runs: List[int], model_path: Path, deadline_s: float = 2.0, dataset: str = "eegbci", data_dir: str = "") -> None:
+def cmd_predict_stream(subject: int, runs: List[int], model_path: Path, deadline_s: float = 2.0, dataset: str = "eegbci", data_dir: str = "",
+	l_freq: float = 8.0, h_freq: float = 30.0, montage: str = "standard_1005", tmin: float = -0.2, tmax: float = 2.0, baseline_start: float | None = None, baseline_end: float | None = 0.0,
+	notch: str = "", decim: int = 1, reject_eeg_uv: float | None = None) -> None:
 	if not model_path.exists():
 		raise FileNotFoundError(f"Model not found: {model_path}")
 	saved = joblib.load(model_path)
@@ -87,8 +114,17 @@ def cmd_predict_stream(subject: int, runs: List[int], model_path: Path, deadline
 
 	files = fetch_subject_paths(dataset, subject, runs, data_dir=data_dir or None)
 	raw = raw_from_files(files)
-	raw = preprocess_raw(raw, l_freq=8.0, h_freq=30.0)
-	epochs, _ = epoch_motor_imagery(raw, tmin=-0.2, tmax=2.0)
+	notch_freqs = []
+	if notch:
+		if notch.lower() in ("50", "60"):
+			notch_freqs = [float(notch)]
+		else:
+			try:
+				notch_freqs = [float(x) for x in notch.split(",") if x]
+			except Exception:
+				notch_freqs = []
+	raw = preprocess_raw(raw, l_freq=l_freq, h_freq=h_freq, montage=montage, notch_freqs=notch_freqs or None)
+	epochs, _ = epoch_motor_imagery(raw, tmin=tmin, tmax=tmax, baseline=(baseline_start, baseline_end), decim=decim, reject_eeg_uv=reject_eeg_uv)
 	X, y = epochs_to_Xy(epochs)
 
 	correct = 0
@@ -163,6 +199,20 @@ def main() -> None:
 	parser.add_argument("--grid-search", action="store_true", help="Enable GridSearchCV on the pipeline")
 	parser.add_argument("--dataset", type=str, default="eegbci", help="eegbci or bnci2014_001")
 	parser.add_argument("--data-dir", type=str, default="", help="Local data directory for alt dataset (e.g., BNCI GDFs)")
+	# Preprocessing / epoching options
+	parser.add_argument("--l-freq", type=float, default=8.0)
+	parser.add_argument("--h-freq", type=float, default=30.0)
+	parser.add_argument("--montage", type=str, default="standard_1005")
+	parser.add_argument("--tmin", type=float, default=-0.2)
+	parser.add_argument("--tmax", type=float, default=2.0)
+	parser.add_argument("--baseline-start", type=float, default=None)
+	parser.add_argument("--baseline-end", type=float, default=0.0)
+	parser.add_argument("--notch", type=str, default="", help="Notch freqs: '50', '60' or '50,100' etc")
+	parser.add_argument("--decim", type=int, default=1, help="Decimation factor for epochs")
+	parser.add_argument("--reject-eeg-uv", type=float, default=None, help="Artifact rejection threshold in microvolts")
+	# CV control
+	parser.add_argument("--random-state", type=int, default=42)
+	parser.add_argument("--n-jobs", type=int, default=-1)
 
 	args = parser.parse_args()
 
@@ -189,7 +239,9 @@ def main() -> None:
 
 	if args.mode == "train":
 		# Train on all default runs
-		model_path = cmd_train(subject, RUNS_ALL, args.csp_components, args.cv_folds, args.pipeline, args.classifier, args.grid_search, args.dataset, args.data_dir)
+		model_path = cmd_train(subject, RUNS_ALL, args.csp_components, args.cv_folds, args.pipeline, args.classifier, args.grid_search, args.dataset, args.data_dir,
+							l_freq=args.l_freq, h_freq=args.h_freq, montage=args.montage, tmin=args.tmin, tmax=args.tmax, baseline_start=args.baseline_start, baseline_end=args.baseline_end,
+							notch=args.notch, decim=args.decim, reject_eeg_uv=args.reject_eeg_uv, random_state=args.random_state, n_jobs=args.n_jobs)
 		print(f"Saved model: {model_path}")
 	else:
 		# Predict on a specific run (stream-like per-epoch output)
@@ -197,7 +249,9 @@ def main() -> None:
 			parser.error("predict mode requires <run> argument")
 		# Resolve model path
 		model_path = Path(args.model_path) if args.model_path else Path(f"model_subject{subject:02d}.joblib")
-		cmd_predict_stream(subject, [run], model_path, dataset=args.dataset, data_dir=args.data_dir)
+		cmd_predict_stream(subject, [run], model_path, dataset=args.dataset, data_dir=args.data_dir,
+						 l_freq=args.l_freq, h_freq=args.h_freq, montage=args.montage, tmin=args.tmin, tmax=args.tmax, baseline_start=args.baseline_start, baseline_end=args.baseline_end,
+						 notch=args.notch, decim=args.decim, reject_eeg_uv=args.reject_eeg_uv)
 
 
 if __name__ == "__main__":
