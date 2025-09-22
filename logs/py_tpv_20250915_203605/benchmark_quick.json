@@ -1,0 +1,20 @@
+[
+  {
+    "pipeline": "csp",
+    "classifier": "lda",
+    "accuracy": 0.7,
+    "std": 0.12957670877434,
+    "time": 5.303655624389648,
+    "n_epochs": 90,
+    "error": null
+  },
+  {
+    "pipeline": "csp",
+    "classifier": "svm",
+    "accuracy": 0.7,
+    "std": 0.12957670877434,
+    "time": 4.726734399795532,
+    "n_epochs": 90,
+    "error": null
+  }
+]

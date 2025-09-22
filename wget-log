@@ -1,51 +1,0 @@
-HTTP request sent, awaiting response... 200 OK
-Length: 2555616 (2.4M) [application/octet-stream]
-Saving to: ‘physionet.org/files/eegmmidb/1.0.0/S075/S075R05.edf’
-
-
-
-2024-12-03 15:56:24 (474 KB/s) - ‘physionet.org/files/eegmmidb/1.0.0/S075/S075R05.edf’ saved [2555616/2555616]
-
---2024-12-03 15:56:24--  https://physionet.org/files/eegmmidb/1.0.0/S075/S075R05.edf.event
-Reusing existing connection to physionet.org:443.
-HTTP request sent, awaiting response... 200 OK
-Length: 638 [text/plain]
-Saving to: ‘physionet.org/files/eegmmidb/1.0.0/S075/S075R05.edf.event’
-
-
-
-2024-12-03 15:56:24 (714 MB/s) - ‘physionet.org/files/eegmmidb/1.0.0/S075/S075R05.edf.event’ saved [638/638]
-
---2024-12-03 15:56:24--  https://physionet.org/files/eegmmidb/1.0.0/S075/S075R06.edf
-Reusing existing connection to physionet.org:443.
-HTTP request sent, awaiting response... 200 OK
-Length: 2555616 (2.4M) [application/octet-stream]
-Saving to: ‘physionet.org/files/eegmmidb/1.0.0/S075/S075R06.edf’
-
-physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  53%[========================================================>                                                  ]   1.30M   465KB/s               physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  58%[=============================================================>                                             ]   1.41M   469KB/s    eta 2s     physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  62%[=================================================================>                                         ]   1.52M   473KB/s    eta 2s     physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  66%[======================================================================>                                    ]   1.63M   478KB/s    eta 2s     physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  70%[==========================================================================>                                ]   1.71M   473KB/s    eta 2s     physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  75%[===============================================================================>                           ]   1.83M   485KB/s    eta 2s     physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  79%[===================================================================================>                       ]   1.93M   484KB/s    eta 1s     physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  83%[=======================================================================================>                   ]   2.02M   485KB/s    eta 1s     physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  87%[============================================================================================>              ]   2.13M   487KB/s    eta 1s     physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  91%[=================================================================================================>         ]   2.24M   488KB/s    eta 1s     physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e  96%[======================================================================================================>    ]   2.35M   491KB/s    eta 1s     physionet.org/files/eegmmidb/1.0.0/S075/S075R06.e 100%[==========================================================================================================>]   2.44M   491KB/s    in 5.2s    
-
-2024-12-03 15:56:30 (482 KB/s) - ‘physionet.org/files/eegmmidb/1.0.0/S075/S075R06.edf’ saved [2555616/2555616]
-
---2024-12-03 15:56:30--  https://physionet.org/files/eegmmidb/1.0.0/S075/S075R06.edf.event
-Reusing existing connection to physionet.org:443.
-HTTP request sent, awaiting response... 200 OK
-Length: 638 [text/plain]
-Saving to: ‘physionet.org/files/eegmmidb/1.0.0/S075/S075R06.edf.event’
-
-     0K                                                       100%  314M=0s
-
-2024-12-03 15:56:30 (314 MB/s) - ‘physionet.org/files/eegmmidb/1.0.0/S075/S075R06.edf.event’ saved [638/638]
-
---2024-12-03 15:56:30--  https://physionet.org/files/eegmmidb/1.0.0/S075/S075R07.edf
-Reusing existing connection to physionet.org:443.
-HTTP request sent, awaiting response... 200 OK
-Length: 2555616 (2.4M) [application/octet-stream]
-Saving to: ‘physionet.org/files/eegmmidb/1.0.0/S075/S075R07.edf’
-
-     0K .......... .......... .......... .......... ..........  2%  568K 4s
-    50K .......... .......... .......... .......... ..........  4%  578K 4s
-   100K .......... .......... .......... .......... ..........  6%  547K 4s
-   150K .......... .......... .......... .......... ..........  8%  327K 5s
-   200K .......... .......... .......... .......... .......... 10%  776K 4s
-   250K .......... .......... .......... .......... .......... 12%  468K 4s
-   300K .......... .......... .......... .....

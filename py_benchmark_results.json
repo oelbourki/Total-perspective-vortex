@@ -1,0 +1,56 @@
+[
+  {
+    "pipeline": "csp",
+    "classifier": "svm",
+    "accuracy": 0.7666666666666666,
+    "std": 0.09558139185602918,
+    "time": 4.039159297943115,
+    "n_epochs": 90,
+    "error": null
+  },
+  {
+    "pipeline": "csp",
+    "classifier": "lda",
+    "accuracy": 0.7333333333333334,
+    "std": 0.12372809695177826,
+    "time": 4.067241668701172,
+    "n_epochs": 90,
+    "error": null
+  },
+  {
+    "pipeline": "csp",
+    "classifier": "logreg",
+    "accuracy": 0.7222222222222221,
+    "std": 0.14487116456005886,
+    "time": 4.093185186386108,
+    "n_epochs": 90,
+    "error": null
+  },
+  {
+    "pipeline": "dl",
+    "classifier": "lda",
+    "accuracy": 0.6666666865348816,
+    "std": 0.0,
+    "time": 1.9697811603546143,
+    "n_epochs": 90,
+    "error": null
+  },
+  {
+    "pipeline": "dl",
+    "classifier": "svm",
+    "accuracy": 0.6666666865348816,
+    "std": 0.0,
+    "time": 1.0546150207519531,
+    "n_epochs": 90,
+    "error": null
+  },
+  {
+    "pipeline": "dl",
+    "classifier": "logreg",
+    "accuracy": 0.3333333432674408,
+    "std": 0.0,
+    "time": 1.011394739151001,
+    "n_epochs": 90,
+    "error": null
+  }
+]

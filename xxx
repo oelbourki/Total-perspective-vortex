@@ -1,0 +1,1637 @@
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S001/S001R03.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S001/S001R04.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S001/S001R07.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S001/S001R08.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S001/S001R11.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S001/S001R12.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+subject 001: run 3: nan, run 4: nan, run 7: nan, run 8: nan, run 11: nan, run 12: nan
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S002/S002R03.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S002/S002R04.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S002/S002R07.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S002/S002R08.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S002/S002R11.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S002/S002R12.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+subject 002: run 3: nan, run 4: nan, run 7: nan, run 8: nan, run 11: nan, run 12: nan
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S003/S003R03.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S003/S003R04.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S003/S003R07.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S003/S003R08.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S003/S003R11.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S003/S003R12.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+subject 003: run 3: nan, run 4: nan, run 7: nan, run 8: nan, run 11: nan, run 12: nan
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R03.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R04.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R07.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R08.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R11.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R12.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+subject 004: run 3: nan, run 4: nan, run 7: nan, run 8: nan, run 11: nan, run 12: nan
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S005/S005R03.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S005/S005R04.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S005/S005R07.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S005/S005R08.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S005/S005R11.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S005/S005R12.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+subject 005: run 3: nan, run 4: nan, run 7: nan, run 8: nan, run 11: nan, run 12: nan
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S006/S006R03.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S006/S006R04.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S006/S006R07.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S006/S006R08.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S006/S006R11.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S006/S006R12.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+subject 006: run 3: nan, run 4: nan, run 7: nan, run 8: nan, run 11: nan, run 12: nan
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S007/S007R03.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S007/S007R04.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S007/S007R07.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S007/S007R08.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S007/S007R11.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S007/S007R12.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19999  =      0.000 ...   124.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+subject 007: run 3: nan, run 4: nan, run 7: nan, run 8: nan, run 11: nan, run 12: nan
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S008/S008R03.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S008/S008R04.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S008/S008R07.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S008/S008R08.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S008/S008R11.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S008/S008R12.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+subject 008: run 3: nan, run 4: nan, run 7: nan, run 8: nan, run 11: nan, run 12: nan
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S009/S009R03.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S009/S009R04.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S009/S009R07.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S009/S009R08.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S009/S009R11.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S009/S009R12.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+subject 009: run 3: nan, run 4: nan, run 7: nan, run 8: nan, run 11: nan, run 12: nan
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S010/S010R03.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S010/S010R04.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S010/S010R07.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S010/S010R08.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S010/S010R11.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S010/S010R12.edf...
+EDF file detected
+Setting channel info structure...
+Creating raw.info structure...
+Reading 0 ... 19679  =      0.000 ...   122.994 secs...
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 8 - 30 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 8.00
+- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
+- Upper passband edge: 30.00 Hz
+- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
+- Filter length: 265 samples (1.656 s)
+
+Used Annotations descriptions: [np.str_('T0'), np.str_('T1'), np.str_('T2')]
+Not setting metadata
+15 matching events found
+Setting baseline interval to [-0.2, 0.0] s
+Applying baseline correction (mode: mean)
+0 projection items activated
+Using data from preloaded Raw for 15 events and 353 original time points ...
+0 bad epochs dropped
+subject 010: run 3: nan, run 4: nan, run 7: nan, run 8: nan, run 11: nan, run 12: nan
+
+experiment 3:           accuracy = nan
+experiment 4:           accuracy = nan
+experiment 7:           accuracy = nan
+experiment 8:           accuracy = nan
+experiment 11:           accuracy = nan
+experiment 12:           accuracy = nan

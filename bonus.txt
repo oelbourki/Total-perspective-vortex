@@ -1,6 +1,0 @@
-Wavelet bandpower features: Compute per-channel bandpower with Morlet/Daubechies and feed into the existing Pipeline.
-Alternative classifier swap: Add options for LDA/SVM/LogReg (with class weights), selectable via CLI.
-Hyperparameter search: Wrap the Pipeline in GridSearchCV/RandomizedSearchCV for CSP components, shrinkage, and classifier params.
-Notch + improved filtering: Add 50/60 Hz notch and configurable band edges; expose via CLI.
-Per-epoch normalization: Add z-scoring or robust scaling per channel before CSP.
-CSP pattern visualization: Plot CSP spatial patterns/topomaps to interpret components.
