@@ -1,154 +1,0 @@
-Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R03.edf...
-EDF file detected
-Setting channel info structure...
-Creating raw.info structure...
-Reading 0 ... 19679  =      0.000 ...   122.994 secs...
-Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R04.edf...
-EDF file detected
-Setting channel info structure...
-Creating raw.info structure...
-Reading 0 ... 19679  =      0.000 ...   122.994 secs...
-Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R07.edf...
-EDF file detected
-Setting channel info structure...
-Creating raw.info structure...
-Reading 0 ... 19679  =      0.000 ...   122.994 secs...
-Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R08.edf...
-EDF file detected
-Setting channel info structure...
-Creating raw.info structure...
-Reading 0 ... 19679  =      0.000 ...   122.994 secs...
-Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R11.edf...
-EDF file detected
-Setting channel info structure...
-Creating raw.info structure...
-Reading 0 ... 19679  =      0.000 ...   122.994 secs...
-Extracting EDF parameters from /home/agi/mne_data/MNE-eegbci-data/files/eegmmidb/1.0.0/S004/S004R12.edf...
-EDF file detected
-Setting channel info structure...
-Creating raw.info structure...
-Reading 0 ... 19679  =      0.000 ...   122.994 secs...
-Filtering raw data in 6 contiguous segments
-Setting up band-pass filter from 8 - 30 Hz
-
-FIR filter parameters
----------------------
-Designing a one-pass, zero-phase, non-causal bandpass filter:
-- Windowed time-domain design (firwin) method
-- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
-- Lower passband edge: 8.00
-- Lower transition bandwidth: 2.00 Hz (-6 dB cutoff frequency: 7.00 Hz)
-- Upper passband edge: 30.00 Hz
-- Upper transition bandwidth: 7.50 Hz (-6 dB cutoff frequency: 33.75 Hz)
-- Filter length: 265 samples (1.656 s)
-
-Used Annotations descriptions: ['T0', 'T1', 'T2']
-Not setting metadata
-90 matching events found
-Setting baseline interval to [-0.2, 0.0] s
-Applying baseline correction (mode: mean)
-0 projection items activated
-Using data from preloaded Raw for 90 events and 353 original time points ...
-0 bad epochs dropped
-Sanity Checking: |          | 0/? [00:00<?, ?it/s]Sanity Checking: |          | 0/? [00:00<?, ?it/s]Sanity Checking DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s]Sanity Checking DataLoader 0: 100%|██████████| 1/1 [00:00<00:00,  1.80it/s]                                                                           Training: |          | 0/? [00:00<?, ?it/s]Training: |          | 0/? [00:00<?, ?it/s]Epoch 0:   0%|          | 0/2 [00:00<?, ?it/s]Epoch 0:  50%|█████     | 1/2 [00:00<00:00,  3.69it/s]Epoch 0:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s, v_num=0, train_loss=0.693, train_acc=0.484]Epoch 0: 100%|██████████| 2/2 [00:00<00:00,  6.85it/s, v_num=0, train_loss=0.693, train_acc=0.484]Epoch 0: 100%|██████████| 2/2 [00:00<00:00,  6.83it/s, v_num=0, train_loss=0.693, train_acc=0.375]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 228.32it/s][A
-                                                                       [AEpoch 0: 100%|██████████| 2/2 [00:00<00:00,  6.57it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.686, val_acc=0.611]Epoch 0: 100%|██████████| 2/2 [00:00<00:00,  6.55it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.686, val_acc=0.611]Epoch 0:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.686, val_acc=0.611]        Epoch 1:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.686, val_acc=0.611]Epoch 1:  50%|█████     | 1/2 [00:00<00:00, 77.13it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.686, val_acc=0.611]Epoch 1:  50%|█████     | 1/2 [00:00<00:00, 27.99it/s, v_num=0, train_loss=0.693, train_acc=0.547, val_loss=0.686, val_acc=0.611]Epoch 1: 100%|██████████| 2/2 [00:00<00:00, 45.37it/s, v_num=0, train_loss=0.693, train_acc=0.547, val_loss=0.686, val_acc=0.611]Epoch 1: 100%|██████████| 2/2 [00:00<00:00, 44.17it/s, v_num=0, train_loss=0.696, train_acc=0.375, val_loss=0.686, val_acc=0.611]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 179.13it/s][A
-                                                                       [AEpoch 1: 100%|██████████| 2/2 [00:00<00:00, 33.21it/s, v_num=0, train_loss=0.696, train_acc=0.375, val_loss=0.685, val_acc=0.611]Epoch 1: 100%|██████████| 2/2 [00:00<00:00, 32.83it/s, v_num=0, train_loss=0.696, train_acc=0.375, val_loss=0.685, val_acc=0.611]Epoch 1:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.696, train_acc=0.375, val_loss=0.685, val_acc=0.611]        Epoch 2:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.696, train_acc=0.375, val_loss=0.685, val_acc=0.611]Epoch 2:  50%|█████     | 1/2 [00:00<00:00, 73.51it/s, v_num=0, train_loss=0.696, train_acc=0.375, val_loss=0.685, val_acc=0.611]Epoch 2:  50%|█████     | 1/2 [00:00<00:00, 31.71it/s, v_num=0, train_loss=0.692, train_acc=0.531, val_loss=0.685, val_acc=0.611]Epoch 2: 100%|██████████| 2/2 [00:00<00:00, 50.35it/s, v_num=0, train_loss=0.692, train_acc=0.531, val_loss=0.685, val_acc=0.611]Epoch 2: 100%|██████████| 2/2 [00:00<00:00, 49.73it/s, v_num=0, train_loss=0.693, train_acc=0.500, val_loss=0.685, val_acc=0.611]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 208.15it/s][A
-                                                                       [AEpoch 2: 100%|██████████| 2/2 [00:00<00:00, 39.27it/s, v_num=0, train_loss=0.693, train_acc=0.500, val_loss=0.687, val_acc=0.611]Epoch 2: 100%|██████████| 2/2 [00:00<00:00, 38.79it/s, v_num=0, train_loss=0.693, train_acc=0.500, val_loss=0.687, val_acc=0.611]Epoch 2:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.693, train_acc=0.500, val_loss=0.687, val_acc=0.611]        Epoch 3:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.693, train_acc=0.500, val_loss=0.687, val_acc=0.611]Epoch 3:  50%|█████     | 1/2 [00:00<00:00, 69.09it/s, v_num=0, train_loss=0.693, train_acc=0.500, val_loss=0.687, val_acc=0.611]Epoch 3:  50%|█████     | 1/2 [00:00<00:00, 27.72it/s, v_num=0, train_loss=0.692, train_acc=0.547, val_loss=0.687, val_acc=0.611]Epoch 3: 100%|██████████| 2/2 [00:00<00:00, 45.23it/s, v_num=0, train_loss=0.692, train_acc=0.547, val_loss=0.687, val_acc=0.611]Epoch 3: 100%|██████████| 2/2 [00:00<00:00, 44.26it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.687, val_acc=0.611]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 280.69it/s][A
-                                                                       [AEpoch 3: 100%|██████████| 2/2 [00:00<00:00, 36.32it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.688, val_acc=0.611]Epoch 3: 100%|██████████| 2/2 [00:00<00:00, 35.96it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.688, val_acc=0.611]Epoch 3:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.688, val_acc=0.611]        Epoch 4:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.688, val_acc=0.611]Epoch 4:  50%|█████     | 1/2 [00:00<00:00, 82.67it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.688, val_acc=0.611]Epoch 4:  50%|█████     | 1/2 [00:00<00:00, 28.88it/s, v_num=0, train_loss=0.693, train_acc=0.516, val_loss=0.688, val_acc=0.611]Epoch 4: 100%|██████████| 2/2 [00:00<00:00, 47.72it/s, v_num=0, train_loss=0.693, train_acc=0.516, val_loss=0.688, val_acc=0.611]Epoch 4: 100%|██████████| 2/2 [00:00<00:00, 47.16it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.688, val_acc=0.611]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 394.42it/s][A
-                                                                       [AEpoch 4: 100%|██████████| 2/2 [00:00<00:00, 38.77it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.689, val_acc=0.611]Epoch 4: 100%|██████████| 2/2 [00:00<00:00, 38.32it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.689, val_acc=0.611]Epoch 4:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.689, val_acc=0.611]        Epoch 5:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.689, val_acc=0.611]Epoch 5:  50%|█████     | 1/2 [00:00<00:00, 84.66it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.689, val_acc=0.611]Epoch 5:  50%|█████     | 1/2 [00:00<00:00, 61.81it/s, v_num=0, train_loss=0.693, train_acc=0.531, val_loss=0.689, val_acc=0.611]Epoch 5: 100%|██████████| 2/2 [00:00<00:00, 74.32it/s, v_num=0, train_loss=0.693, train_acc=0.531, val_loss=0.689, val_acc=0.611]Epoch 5: 100%|██████████| 2/2 [00:00<00:00, 73.31it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.689, val_acc=0.611]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 366.12it/s][A
-                                                                       [AEpoch 5: 100%|██████████| 2/2 [00:00<00:00, 56.66it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.691, val_acc=0.611]Epoch 5: 100%|██████████| 2/2 [00:00<00:00, 54.81it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.691, val_acc=0.611]Epoch 5:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.691, val_acc=0.611]        Epoch 6:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.691, val_acc=0.611]Epoch 6:  50%|█████     | 1/2 [00:00<00:00, 110.91it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.691, val_acc=0.611]Epoch 6:  50%|█████     | 1/2 [00:00<00:00, 68.86it/s, v_num=0, train_loss=0.692, train_acc=0.531, val_loss=0.691, val_acc=0.611] Epoch 6: 100%|██████████| 2/2 [00:00<00:00, 93.18it/s, v_num=0, train_loss=0.692, train_acc=0.531, val_loss=0.691, val_acc=0.611]Epoch 6: 100%|██████████| 2/2 [00:00<00:00, 90.77it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.691, val_acc=0.611]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 453.44it/s][A
-                                                                       [AEpoch 6: 100%|██████████| 2/2 [00:00<00:00, 68.93it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.694, val_acc=0.389]Epoch 6: 100%|██████████| 2/2 [00:00<00:00, 66.12it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.694, val_acc=0.389]Epoch 6:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.694, val_acc=0.389]        Epoch 7:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.694, val_acc=0.389]Epoch 7:  50%|█████     | 1/2 [00:00<00:00, 103.55it/s, v_num=0, train_loss=0.692, train_acc=0.500, val_loss=0.694, val_acc=0.389]Epoch 7:  50%|█████     | 1/2 [00:00<00:00, 68.63it/s, v_num=0, train_loss=0.692, train_acc=0.547, val_loss=0.694, val_acc=0.389] Epoch 7: 100%|██████████| 2/2 [00:00<00:00, 83.15it/s, v_num=0, train_loss=0.692, train_acc=0.547, val_loss=0.694, val_acc=0.389]Epoch 7: 100%|██████████| 2/2 [00:00<00:00, 80.20it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.694, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 200.83it/s][A
-                                                                       [AEpoch 7: 100%|██████████| 2/2 [00:00<00:00, 53.74it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.698, val_acc=0.389]Epoch 7: 100%|██████████| 2/2 [00:00<00:00, 52.45it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.698, val_acc=0.389]Epoch 7:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.698, val_acc=0.389]        Epoch 8:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.698, val_acc=0.389]Epoch 8:  50%|█████     | 1/2 [00:00<00:00, 93.57it/s, v_num=0, train_loss=0.694, train_acc=0.375, val_loss=0.698, val_acc=0.389]Epoch 8:  50%|█████     | 1/2 [00:00<00:00, 65.02it/s, v_num=0, train_loss=0.692, train_acc=0.547, val_loss=0.698, val_acc=0.389]Epoch 8: 100%|██████████| 2/2 [00:00<00:00, 90.03it/s, v_num=0, train_loss=0.692, train_acc=0.547, val_loss=0.698, val_acc=0.389]Epoch 8: 100%|██████████| 2/2 [00:00<00:00, 88.11it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.698, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 240.22it/s][A
-                                                                       [AEpoch 8: 100%|██████████| 2/2 [00:00<00:00, 61.70it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.702, val_acc=0.389]Epoch 8: 100%|██████████| 2/2 [00:00<00:00, 60.11it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.702, val_acc=0.389]Epoch 8:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.702, val_acc=0.389]        Epoch 9:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.702, val_acc=0.389]Epoch 9:  50%|█████     | 1/2 [00:00<00:00, 93.63it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.702, val_acc=0.389]Epoch 9:  50%|█████     | 1/2 [00:00<00:00, 68.22it/s, v_num=0, train_loss=0.692, train_acc=0.516, val_loss=0.702, val_acc=0.389]Epoch 9: 100%|██████████| 2/2 [00:00<00:00, 85.82it/s, v_num=0, train_loss=0.692, train_acc=0.516, val_loss=0.702, val_acc=0.389]Epoch 9: 100%|██████████| 2/2 [00:00<00:00, 83.10it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.702, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 256.23it/s][A
-                                                                       [AEpoch 9: 100%|██████████| 2/2 [00:00<00:00, 58.32it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.707, val_acc=0.389]Epoch 9: 100%|██████████| 2/2 [00:00<00:00, 55.82it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.707, val_acc=0.389]Epoch 9:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.707, val_acc=0.389]        Epoch 10:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.707, val_acc=0.389]Epoch 10:  50%|█████     | 1/2 [00:00<00:00, 101.42it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.707, val_acc=0.389]Epoch 10:  50%|█████     | 1/2 [00:00<00:00, 72.62it/s, v_num=0, train_loss=0.692, train_acc=0.562, val_loss=0.707, val_acc=0.389] Epoch 10: 100%|██████████| 2/2 [00:00<00:00, 94.95it/s, v_num=0, train_loss=0.692, train_acc=0.562, val_loss=0.707, val_acc=0.389]Epoch 10: 100%|██████████| 2/2 [00:00<00:00, 92.74it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.707, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 321.85it/s][A
-                                                                       [AEpoch 10: 100%|██████████| 2/2 [00:00<00:00, 67.31it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.715, val_acc=0.389]Epoch 10: 100%|██████████| 2/2 [00:00<00:00, 65.92it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.715, val_acc=0.389]Epoch 10:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.715, val_acc=0.389]        Epoch 11:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.715, val_acc=0.389]Epoch 11:  50%|█████     | 1/2 [00:00<00:00, 71.67it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.715, val_acc=0.389]Epoch 11:  50%|█████     | 1/2 [00:00<00:00, 59.71it/s, v_num=0, train_loss=0.691, train_acc=0.594, val_loss=0.715, val_acc=0.389]Epoch 11: 100%|██████████| 2/2 [00:00<00:00, 85.87it/s, v_num=0, train_loss=0.691, train_acc=0.594, val_loss=0.715, val_acc=0.389]Epoch 11: 100%|██████████| 2/2 [00:00<00:00, 84.64it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.715, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 458.90it/s][A
-                                                                       [AEpoch 11: 100%|██████████| 2/2 [00:00<00:00, 63.81it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.724, val_acc=0.389]Epoch 11: 100%|██████████| 2/2 [00:00<00:00, 61.70it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.724, val_acc=0.389]Epoch 11:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.724, val_acc=0.389]        Epoch 12:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.724, val_acc=0.389]Epoch 12:  50%|█████     | 1/2 [00:00<00:00, 87.74it/s, v_num=0, train_loss=0.693, train_acc=0.375, val_loss=0.724, val_acc=0.389]Epoch 12:  50%|█████     | 1/2 [00:00<00:00, 68.41it/s, v_num=0, train_loss=0.691, train_acc=0.719, val_loss=0.724, val_acc=0.389]Epoch 12: 100%|██████████| 2/2 [00:00<00:00, 94.05it/s, v_num=0, train_loss=0.691, train_acc=0.719, val_loss=0.724, val_acc=0.389]Epoch 12: 100%|██████████| 2/2 [00:00<00:00, 92.46it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.724, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 364.50it/s][A
-                                                                       [AEpoch 12: 100%|██████████| 2/2 [00:00<00:00, 68.36it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.735, val_acc=0.389]Epoch 12: 100%|██████████| 2/2 [00:00<00:00, 67.17it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.735, val_acc=0.389]Epoch 12:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.735, val_acc=0.389]        Epoch 13:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.735, val_acc=0.389]Epoch 13:  50%|█████     | 1/2 [00:00<00:00, 99.49it/s, v_num=0, train_loss=0.692, train_acc=0.625, val_loss=0.735, val_acc=0.389]Epoch 13:  50%|█████     | 1/2 [00:00<00:00, 71.20it/s, v_num=0, train_loss=0.691, train_acc=0.766, val_loss=0.735, val_acc=0.389]Epoch 13: 100%|██████████| 2/2 [00:00<00:00, 93.03it/s, v_num=0, train_loss=0.691, train_acc=0.766, val_loss=0.735, val_acc=0.389]Epoch 13: 100%|██████████| 2/2 [00:00<00:00, 90.96it/s, v_num=0, train_loss=0.690, train_acc=1.000, val_loss=0.735, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 380.09it/s][A
-                                                                       [AEpoch 13: 100%|██████████| 2/2 [00:00<00:00, 68.60it/s, v_num=0, train_loss=0.690, train_acc=1.000, val_loss=0.755, val_acc=0.389]Epoch 13: 100%|██████████| 2/2 [00:00<00:00, 67.44it/s, v_num=0, train_loss=0.690, train_acc=1.000, val_loss=0.755, val_acc=0.389]Epoch 13:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.690, train_acc=1.000, val_loss=0.755, val_acc=0.389]        Epoch 14:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.690, train_acc=1.000, val_loss=0.755, val_acc=0.389]Epoch 14:  50%|█████     | 1/2 [00:00<00:00, 91.26it/s, v_num=0, train_loss=0.690, train_acc=1.000, val_loss=0.755, val_acc=0.389]Epoch 14:  50%|█████     | 1/2 [00:00<00:00, 66.88it/s, v_num=0, train_loss=0.690, train_acc=0.797, val_loss=0.755, val_acc=0.389]Epoch 14: 100%|██████████| 2/2 [00:00<00:00, 93.11it/s, v_num=0, train_loss=0.690, train_acc=0.797, val_loss=0.755, val_acc=0.389]Epoch 14: 100%|██████████| 2/2 [00:00<00:00, 91.37it/s, v_num=0, train_loss=0.690, train_acc=0.750, val_loss=0.755, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 433.30it/s][A
-                                                                       [AEpoch 14: 100%|██████████| 2/2 [00:00<00:00, 67.72it/s, v_num=0, train_loss=0.690, train_acc=0.750, val_loss=0.796, val_acc=0.389]Epoch 14: 100%|██████████| 2/2 [00:00<00:00, 66.19it/s, v_num=0, train_loss=0.690, train_acc=0.750, val_loss=0.796, val_acc=0.389]Epoch 14:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.690, train_acc=0.750, val_loss=0.796, val_acc=0.389]        Epoch 15:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.690, train_acc=0.750, val_loss=0.796, val_acc=0.389]Epoch 15:  50%|█████     | 1/2 [00:00<00:00, 100.08it/s, v_num=0, train_loss=0.690, train_acc=0.750, val_loss=0.796, val_acc=0.389]Epoch 15:  50%|█████     | 1/2 [00:00<00:00, 77.03it/s, v_num=0, train_loss=0.690, train_acc=0.703, val_loss=0.796, val_acc=0.389] Epoch 15: 100%|██████████| 2/2 [00:00<00:00, 91.35it/s, v_num=0, train_loss=0.690, train_acc=0.703, val_loss=0.796, val_acc=0.389]Epoch 15: 100%|██████████| 2/2 [00:00<00:00, 89.53it/s, v_num=0, train_loss=0.690, train_acc=0.500, val_loss=0.796, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 291.37it/s][A
-                                                                       [AEpoch 15: 100%|██████████| 2/2 [00:00<00:00, 63.14it/s, v_num=0, train_loss=0.690, train_acc=0.500, val_loss=0.871, val_acc=0.389]Epoch 15: 100%|██████████| 2/2 [00:00<00:00, 61.02it/s, v_num=0, train_loss=0.690, train_acc=0.500, val_loss=0.871, val_acc=0.389]Epoch 15:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.690, train_acc=0.500, val_loss=0.871, val_acc=0.389]        Epoch 16:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.690, train_acc=0.500, val_loss=0.871, val_acc=0.389]Epoch 16:  50%|█████     | 1/2 [00:00<00:00, 56.09it/s, v_num=0, train_loss=0.690, train_acc=0.500, val_loss=0.871, val_acc=0.389]Epoch 16:  50%|█████     | 1/2 [00:00<00:00, 49.52it/s, v_num=0, train_loss=0.689, train_acc=0.609, val_loss=0.871, val_acc=0.389]Epoch 16: 100%|██████████| 2/2 [00:00<00:00, 67.85it/s, v_num=0, train_loss=0.689, train_acc=0.609, val_loss=0.871, val_acc=0.389]Epoch 16: 100%|██████████| 2/2 [00:00<00:00, 66.07it/s, v_num=0, train_loss=0.689, train_acc=0.500, val_loss=0.871, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 299.53it/s][A
-                                                                       [AEpoch 16: 100%|██████████| 2/2 [00:00<00:00, 47.76it/s, v_num=0, train_loss=0.689, train_acc=0.500, val_loss=0.988, val_acc=0.389]Epoch 16: 100%|██████████| 2/2 [00:00<00:00, 47.18it/s, v_num=0, train_loss=0.689, train_acc=0.500, val_loss=0.988, val_acc=0.389]Epoch 16:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.689, train_acc=0.500, val_loss=0.988, val_acc=0.389]        Epoch 17:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.689, train_acc=0.500, val_loss=0.988, val_acc=0.389]Epoch 17:  50%|█████     | 1/2 [00:00<00:00, 84.50it/s, v_num=0, train_loss=0.689, train_acc=0.500, val_loss=0.988, val_acc=0.389]Epoch 17:  50%|█████     | 1/2 [00:00<00:00, 68.10it/s, v_num=0, train_loss=0.688, train_acc=0.562, val_loss=0.988, val_acc=0.389]Epoch 17: 100%|██████████| 2/2 [00:00<00:00, 80.97it/s, v_num=0, train_loss=0.688, train_acc=0.562, val_loss=0.988, val_acc=0.389]Epoch 17: 100%|██████████| 2/2 [00:00<00:00, 78.92it/s, v_num=0, train_loss=0.686, train_acc=0.500, val_loss=0.988, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 247.73it/s][A
-                                                                       [AEpoch 17: 100%|██████████| 2/2 [00:00<00:00, 55.90it/s, v_num=0, train_loss=0.686, train_acc=0.500, val_loss=1.180, val_acc=0.389]Epoch 17: 100%|██████████| 2/2 [00:00<00:00, 54.48it/s, v_num=0, train_loss=0.686, train_acc=0.500, val_loss=1.180, val_acc=0.389]Epoch 17:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.686, train_acc=0.500, val_loss=1.180, val_acc=0.389]        Epoch 18:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.686, train_acc=0.500, val_loss=1.180, val_acc=0.389]Epoch 18:  50%|█████     | 1/2 [00:00<00:00, 64.22it/s, v_num=0, train_loss=0.686, train_acc=0.500, val_loss=1.180, val_acc=0.389]Epoch 18:  50%|█████     | 1/2 [00:00<00:00, 51.81it/s, v_num=0, train_loss=0.686, train_acc=0.562, val_loss=1.180, val_acc=0.389]Epoch 18: 100%|██████████| 2/2 [00:00<00:00, 62.57it/s, v_num=0, train_loss=0.686, train_acc=0.562, val_loss=1.180, val_acc=0.389]Epoch 18: 100%|██████████| 2/2 [00:00<00:00, 61.34it/s, v_num=0, train_loss=0.692, train_acc=0.375, val_loss=1.180, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 196.13it/s][A
-                                                                       [AEpoch 18: 100%|██████████| 2/2 [00:00<00:00, 44.25it/s, v_num=0, train_loss=0.692, train_acc=0.375, val_loss=1.410, val_acc=0.389]Epoch 18: 100%|██████████| 2/2 [00:00<00:00, 43.57it/s, v_num=0, train_loss=0.692, train_acc=0.375, val_loss=1.410, val_acc=0.389]Epoch 18:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.375, val_loss=1.410, val_acc=0.389]        Epoch 19:   0%|          | 0/2 [00:00<?, ?it/s, v_num=0, train_loss=0.692, train_acc=0.375, val_loss=1.410, val_acc=0.389]Epoch 19:  50%|█████     | 1/2 [00:00<00:00, 92.77it/s, v_num=0, train_loss=0.692, train_acc=0.375, val_loss=1.410, val_acc=0.389]Epoch 19:  50%|█████     | 1/2 [00:00<00:00, 70.21it/s, v_num=0, train_loss=0.686, train_acc=0.516, val_loss=1.410, val_acc=0.389]Epoch 19: 100%|██████████| 2/2 [00:00<00:00, 70.66it/s, v_num=0, train_loss=0.686, train_acc=0.516, val_loss=1.410, val_acc=0.389]Epoch 19: 100%|██████████| 2/2 [00:00<00:00, 69.12it/s, v_num=0, train_loss=0.680, train_acc=0.750, val_loss=1.410, val_acc=0.389]
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation: |          | 0/? [00:00<?, ?it/s][A
-Validation DataLoader 0:   0%|          | 0/1 [00:00<?, ?it/s][A
-Validation DataLoader 0: 100%|██████████| 1/1 [00:00<00:00, 222.86it/s][A
-                                                                       [AEpoch 19: 100%|██████████| 2/2 [00:00<00:00, 50.53it/s, v_num=0, train_loss=0.680, train_acc=0.750, val_loss=1.790, val_acc=0.389]Epoch 19: 100%|██████████| 2/2 [00:00<00:00, 48.71it/s, v_num=0, train_loss=0.680, train_acc=0.750, val_loss=1.790, val_acc=0.389]Epoch 19: 100%|██████████| 2/2 [00:00<00:00, 39.14it/s, v_num=0, train_loss=0.680, train_acc=0.750, val_loss=1.790, val_acc=0.389]
-Saved model: py_model_subject04.ckpt
