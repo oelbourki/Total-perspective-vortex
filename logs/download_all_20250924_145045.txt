@@ -1,0 +1,1508 @@
+Downloading EEGBCI: subjects=1..109 (109) runs=[5, 6, 9, 10, 13, 14] threads=16
+Data dir: /home/agi/Total-perspective-vortex/data
+[1/654] ✅ S001 R5: downloaded
+[2/654] ✅ S002 R14: downloaded
+[3/654] ✅ S003 R5: downloaded
+[4/654] ✅ S002 R10: downloaded
+[5/654] ✅ S001 R6: downloaded
+[6/654] ✅ S003 R9: downloaded
+[7/654] ✅ S001 R9: downloaded
+[8/654] ✅ S003 R10: downloaded
+[9/654] ✅ S001 R13: downloaded
+[10/654] ✅ S002 R13: downloaded
+[11/654] ✅ S001 R10: downloaded
+[12/654] ✅ S002 R9: downloaded
+[13/654] ✅ S001 R14: downloaded
+[14/654] ✅ S003 R13: downloaded
+[15/654] ✅ S003 R6: downloaded
+[16/654] ✅ S004 R5: downloaded
+[17/654] ✅ S002 R6: downloaded
+[18/654] ✅ S002 R5: downloaded
+[19/654] ✅ S004 R6: downloaded
+[20/654] ✅ S004 R9: downloaded
+[21/654] ✅ S005 R6: downloaded
+[22/654] ✅ S006 R10: downloaded
+[23/654] ✅ S004 R10: downloaded
+[24/654] ✅ S005 R13: downloaded
+[25/654] ✅ S004 R14: downloaded
+[26/654] ✅ S006 R13: downloaded
+[27/654] ✅ S005 R9: downloaded
+[28/654] ✅ S005 R10: downloaded
+[29/654] ✅ S003 R14: downloaded
+[30/654] ✅ S005 R5: downloaded
+[31/654] ✅ S006 R9: downloaded
+[32/654] ✅ S006 R5: downloaded
+[33/654] ✅ S004 R13: downloaded
+[34/654] ✅ S007 R5: downloaded
+[35/654] ✅ S005 R14: downloaded
+[36/654] ✅ S006 R14: downloaded
+[37/654] ✅ S007 R10: downloaded
+[38/654] ✅ S006 R6: downloaded
+[39/654] ✅ S008 R5: downloaded
+[40/654] ✅ S007 R9: downloaded
+[41/654] ✅ S008 R6: downloaded
+[42/654] ✅ S009 R13: downloaded
+[43/654] ✅ S008 R9: downloaded
+[44/654] ✅ S008 R10: downloaded
+[45/654] ✅ S007 R6: downloaded
+[46/654] ✅ S009 R10: downloaded
+[47/654] ✅ S007 R13: downloaded
+[48/654] ✅ S008 R14: downloaded
+[49/654] ✅ S009 R5: downloaded
+[50/654] ✅ S009 R9: downloaded
+[51/654] ✅ S008 R13: downloaded
+[52/654] ✅ S007 R14: downloaded
+[53/654] ✅ S009 R6: downloaded
+[54/654] ✅ S009 R14: downloaded
+[55/654] ✅ S010 R14: downloaded
+[56/654] ✅ S011 R5: downloaded
+[57/654] ✅ S010 R5: downloaded
+[58/654] ✅ S010 R6: downloaded
+[59/654] ✅ S011 R6: downloaded
+[60/654] ✅ S011 R9: downloaded
+[61/654] ✅ S010 R13: downloaded
+[62/654] ✅ S011 R10: downloaded
+[63/654] ✅ S011 R13: downloaded
+[64/654] ✅ S010 R10: downloaded
+[65/654] ✅ S012 R5: downloaded
+[66/654] ✅ S012 R9: downloaded
+[67/654] ✅ S012 R10: downloaded
+[68/654] ✅ S011 R14: downloaded
+[69/654] ✅ S010 R9: downloaded
+[70/654] ✅ S013 R9: downloaded
+[71/654] ✅ S012 R13: downloaded
+[72/654] ✅ S012 R6: downloaded
+[73/654] ✅ S012 R14: downloaded
+[74/654] ✅ S013 R13: downloaded
+[75/654] ✅ S013 R6: downloaded
+[76/654] ✅ S013 R10: downloaded
+[77/654] ✅ S014 R5: downloaded
+[78/654] ✅ S013 R14: downloaded
+[79/654] ✅ S014 R10: downloaded
+[80/654] ✅ S016 R5: downloaded
+[81/654] ✅ S014 R6: downloaded
+[82/654] ✅ S015 R14: downloaded
+[83/654] ✅ S015 R5: downloaded
+[84/654] ✅ S014 R9: downloaded
+[85/654] ✅ S014 R13: downloaded
+[86/654] ✅ S015 R6: downloaded
+[87/654] ✅ S015 R9: downloaded
+[88/654] ✅ S013 R5: downloaded
+[89/654] ✅ S016 R9: downloaded
+[90/654] ✅ S015 R13: downloaded
+[91/654] ✅ S014 R14: downloaded
+[92/654] ✅ S015 R10: downloaded
+[93/654] ✅ S016 R10: downloaded
+[94/654] ✅ S016 R13: downloaded
+[95/654] ✅ S016 R6: downloaded
+[96/654] ✅ S016 R14: downloaded
+[97/654] ✅ S017 R5: downloaded
+[98/654] ✅ S017 R6: downloaded
+[99/654] ✅ S017 R13: downloaded
+[100/654] ✅ S017 R10: downloaded
+[101/654] ✅ S019 R5: downloaded
+[102/654] ✅ S018 R14: downloaded
+[103/654] ✅ S018 R9: downloaded
+[104/654] ✅ S018 R5: downloaded
+[105/654] ✅ S017 R14: downloaded
+[106/654] ✅ S017 R9: downloaded
+[107/654] ✅ S018 R10: downloaded
+[108/654] ✅ S019 R6: downloaded
+[109/654] ✅ S018 R13: downloaded
+[110/654] ✅ S019 R9: downloaded
+[111/654] ✅ S018 R6: downloaded
+[112/654] ✅ S019 R14: downloaded
+[113/654] ✅ S019 R10: downloaded
+[114/654] ✅ S020 R5: downloaded
+[115/654] ✅ S020 R10: downloaded
+[116/654] ✅ S019 R13: downloaded
+Downloading EEGBCI data
+[117/654] ✅ S020 R14: downloaded
+[118/654] ✅ S020 R6: downloaded
+[119/654] ✅ S020 R9: downloaded
+Downloading EEGBCI data
+Downloading EEGBCI data
+[120/654] ✅ S021 R6: downloaded
+Downloading EEGBCI data
+Downloading EEGBCI data
+Downloading EEGBCI data
+[121/654] ✅ S021 R5: downloaded
+Downloading EEGBCI data
+Downloading EEGBCI data
+Downloading EEGBCI data
+Downloading EEGBCI data
+[122/654] ✅ S020 R13: downloaded
+Downloading EEGBCI data
+Downloading EEGBCI data
+Downloading EEGBCI data
+Downloading EEGBCI data
+Downloading EEGBCI data
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[123/654] ✅ S023 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.5 MB)
+[124/654] ✅ S021 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[125/654] ✅ S023 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[126/654] ✅ S023 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.5 MB)
+[127/654] ✅ S022 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.5 MB)
+[128/654] ✅ S021 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.5 MB)
+[129/654] ✅ S022 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.5 MB)
+[130/654] ✅ S022 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[131/654] ✅ S023 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.5 MB)
+[132/654] ✅ S021 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.5 MB)
+[133/654] ✅ S022 R6: downloaded
+Download complete in 01m21s (2.5 MB)
+[134/654] ✅ S021 R9: downloaded
+Downloading EEGBCI data
+Downloading EEGBCI data
+Download complete in 01m21s (2.5 MB)
+[135/654] ✅ S022 R13: downloaded
+Downloading EEGBCI data
+[136/654] ❌ S022 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S022/S022R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedefd0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[137/654] ❌ S023 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S023/S023R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf250>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+[138/654] ❌ S023 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S023/S023R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf110>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Downloading EEGBCI data
+Download complete in 56s (2.4 MB)
+[139/654] ✅ S024 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m14s (2.4 MB)
+[140/654] ✅ S024 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m13s (2.4 MB)
+[141/654] ✅ S025 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[142/654] ✅ S024 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[143/654] ✅ S025 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[144/654] ✅ S024 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[145/654] ✅ S024 R5: downloaded
+Download complete in 01m15s (2.4 MB)
+[146/654] ✅ S025 R13: downloaded
+Downloading EEGBCI data
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[147/654] ✅ S024 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[148/654] ✅ S026 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[149/654] ✅ S025 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[150/654] ✅ S025 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[151/654] ✅ S025 R9: downloaded
+Downloading EEGBCI data
+[152/654] ❌ S026 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S026/S026R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd810>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m23s (2.4 MB)
+[153/654] ✅ S026 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[154/654] ✅ S027 R5: downloaded
+Downloading EEGBCI data
+Download complete in 02m22s (2.4 MB)
+[155/654] ✅ S026 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+[156/654] ✅ S026 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[157/654] ✅ S028 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[158/654] ✅ S027 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[159/654] ✅ S027 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+[160/654] ✅ S027 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[161/654] ✅ S027 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[162/654] ✅ S027 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[163/654] ✅ S028 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+[164/654] ✅ S028 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[165/654] ✅ S028 R9: downloaded
+Downloading EEGBCI data
+Download complete in 02m26s (2.4 MB)
+[166/654] ✅ S026 R10: downloaded
+Downloading EEGBCI data
+[167/654] ❌ S028 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S028/S028R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd310>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m47s (2.4 MB)
+[168/654] ✅ S028 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m14s (2.5 MB)
+[169/654] ✅ S029 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.5 MB)
+[170/654] ✅ S029 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m14s (2.5 MB)
+[171/654] ✅ S029 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m13s (2.5 MB)
+[172/654] ✅ S030 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.5 MB)
+[173/654] ✅ S029 R10: downloaded
+Downloading EEGBCI data
+[174/654] ❌ S029 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S029/S029R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedda90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m15s (2.5 MB)
+[175/654] ✅ S029 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m14s (2.5 MB)
+[176/654] ✅ S030 R14: downloaded
+Download complete in 01m14s (2.5 MB)
+[177/654] ✅ S030 R13: downloaded
+Downloading EEGBCI data
+Downloading EEGBCI data
+Download complete in 01m15s (2.5 MB)
+[178/654] ✅ S030 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.5 MB)
+[179/654] ✅ S030 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[180/654] ✅ S031 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.5 MB)
+[181/654] ✅ S030 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[182/654] ✅ S031 R6: downloaded
+Downloading EEGBCI data
+[183/654] ❌ S031 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S031/S031R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc550>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m13s (2.4 MB)
+[184/654] ✅ S031 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m14s (2.5 MB)
+[185/654] ✅ S032 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[186/654] ✅ S031 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.5 MB)
+[187/654] ✅ S032 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m13s (2.4 MB)
+[188/654] ✅ S033 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.5 MB)
+[189/654] ✅ S032 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.5 MB)
+[190/654] ✅ S032 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[191/654] ✅ S033 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[192/654] ✅ S033 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[193/654] ✅ S033 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.5 MB)
+[194/654] ✅ S032 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.5 MB)
+[195/654] ✅ S032 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m14s (2.4 MB)
+[196/654] ✅ S033 R14: downloaded
+Downloading EEGBCI data
+[197/654] ❌ S034 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S034/S034R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedefd0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m29s (2.4 MB)
+[198/654] ✅ S031 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[199/654] ✅ S034 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[200/654] ✅ S034 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m14s (2.4 MB)
+[201/654] ✅ S034 R10: downloaded
+Downloading EEGBCI data
+Download complete in 02m29s (2.4 MB)
+[202/654] ✅ S033 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[203/654] ✅ S034 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.5 MB)
+[204/654] ✅ S035 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[205/654] ✅ S034 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.5 MB)
+[206/654] ✅ S035 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.5 MB)
+[207/654] ✅ S035 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.5 MB)
+[208/654] ✅ S035 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.5 MB)
+[209/654] ✅ S035 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.5 MB)
+[210/654] ✅ S035 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[211/654] ✅ S036 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[212/654] ✅ S036 R14: downloaded
+Downloading EEGBCI data
+[213/654] ❌ S036 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S036/S036R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc7d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[214/654] ✅ S036 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[215/654] ✅ S037 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[216/654] ✅ S037 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[217/654] ✅ S037 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[218/654] ✅ S037 R10: downloaded
+Downloading EEGBCI data
+Download complete in 02m31s (2.4 MB)
+[219/654] ✅ S036 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[220/654] ✅ S038 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[221/654] ✅ S037 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[222/654] ✅ S037 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[223/654] ✅ S038 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[224/654] ✅ S038 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[225/654] ✅ S038 R9: downloaded
+Downloading EEGBCI data
+[226/654] ❌ S038 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S038/S038R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc550>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m27s (2.4 MB)
+[227/654] ✅ S036 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[228/654] ✅ S039 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[229/654] ✅ S039 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[230/654] ✅ S038 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m15s (2.4 MB)
+[231/654] ✅ S039 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[232/654] ✅ S039 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[233/654] ✅ S040 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[234/654] ✅ S039 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[235/654] ✅ S040 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[236/654] ✅ S040 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[237/654] ✅ S040 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[238/654] ✅ S041 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[239/654] ✅ S040 R13: downloaded
+Downloading EEGBCI data
+[240/654] ❌ S039 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S039/S039R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede490>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[241/654] ❌ S041 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S041/S041R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70217fe56c10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+[242/654] ✅ S041 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.5 MB)
+[243/654] ✅ S041 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[244/654] ✅ S042 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.5 MB)
+[245/654] ✅ S041 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[246/654] ✅ S041 R13: downloaded
+Downloading EEGBCI data
+Download complete in 02m34s (2.4 MB)
+[247/654] ✅ S040 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[248/654] ✅ S042 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+[249/654] ✅ S042 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[250/654] ✅ S042 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[251/654] ✅ S042 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[252/654] ✅ S042 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[253/654] ✅ S043 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[254/654] ✅ S043 R9: downloaded
+Downloading EEGBCI data
+[255/654] ❌ S043 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S043/S043R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd950>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m55s (2.4 MB)
+[256/654] ✅ S043 R10: downloaded
+Downloading EEGBCI data
+[257/654] ❌ S043 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S043/S043R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeddf90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[258/654] ✅ S044 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[259/654] ✅ S044 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[260/654] ✅ S044 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m52s (2.4 MB)
+[261/654] ✅ S043 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[262/654] ✅ S045 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m26s (2.4 MB)
+[263/654] ✅ S044 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m27s (2.4 MB)
+[264/654] ✅ S044 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[265/654] ✅ S045 R14: downloaded
+Downloading EEGBCI data
+[266/654] ❌ S045 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S045/S045R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70217fe565d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[267/654] ❌ S045 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S045/S045R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede850>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[268/654] ❌ S045 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S045/S045R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf110>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m18s (2.5 MB)
+[269/654] ✅ S046 R6: downloaded
+Downloading EEGBCI data
+Download complete in 02m29s (2.4 MB)
+[270/654] ✅ S045 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.5 MB)
+[271/654] ✅ S046 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.5 MB)
+[272/654] ✅ S046 R10: downloaded
+Downloading EEGBCI data
+Download complete in 02m40s (2.4 MB)
+[273/654] ✅ S044 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[274/654] ✅ S047 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m24s (2.5 MB)
+[275/654] ✅ S046 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[276/654] ✅ S047 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m53s (2.5 MB)
+[277/654] ✅ S046 R9: downloaded
+Downloading EEGBCI data
+Download complete in 02m27s (2.5 MB)
+[278/654] ✅ S046 R5: downloaded
+Downloading EEGBCI data
+[279/654] ❌ S047 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S047/S047R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb890>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[280/654] ❌ S047 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S047/S047R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd090>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[281/654] ❌ S047 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S047/S047R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede490>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[282/654] ❌ S048 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S048/S048R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedefd0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+[283/654] ✅ S048 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[284/654] ✅ S049 R5: downloaded
+Downloading EEGBCI data
+Download complete in 02m25s (2.4 MB)
+[285/654] ✅ S047 R14: downloaded
+Downloading EEGBCI data
+Download complete in 02m27s (2.4 MB)
+[286/654] ✅ S048 R5: downloaded
+Downloading EEGBCI data
+Download complete in 02m27s (2.4 MB)
+[287/654] ✅ S048 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m23s (2.4 MB)
+[288/654] ✅ S049 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m23s (2.4 MB)
+[289/654] ✅ S049 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m32s (2.4 MB)
+[290/654] ✅ S048 R13: downloaded
+Downloading EEGBCI data
+[291/654] ❌ S049 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S049/S049R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd590>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[292/654] ❌ S049 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S049/S049R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedcf50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[293/654] ❌ S049 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S049/S049R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede0d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[294/654] ❌ S050 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S050/S050R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc7d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[295/654] ❌ S050 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S050/S050R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeded50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m02s (2.4 MB)
+[296/654] ✅ S048 R14: downloaded
+Downloading EEGBCI data
+[297/654] ❌ S050 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S050/S050R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf390>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m30s (2.4 MB)
+[298/654] ✅ S050 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m27s (2.4 MB)
+[299/654] ✅ S050 R14: downloaded
+Downloading EEGBCI data
+Download complete in 02m30s (2.4 MB)
+[300/654] ✅ S050 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m26s (2.5 MB)
+[301/654] ✅ S051 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m27s (2.4 MB)
+[302/654] ✅ S051 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m35s (2.4 MB)
+[303/654] ✅ S051 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m28s (2.5 MB)
+[304/654] ✅ S051 R14: downloaded
+Downloading EEGBCI data
+[305/654] ❌ S051 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S051/S051R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede490>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[306/654] ❌ S051 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S051/S051R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd6d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[307/654] ❌ S052 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S052/S052R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede210>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[308/654] ❌ S052 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S052/S052R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbed0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m59s (2.4 MB)
+[309/654] ✅ S052 R6: downloaded
+Downloading EEGBCI data
+Download complete in 02m05s (2.4 MB)
+[310/654] ✅ S052 R10: downloaded
+Downloading EEGBCI data
+[311/654] ❌ S053 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S053/S053R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede350>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m26s (2.4 MB)
+[312/654] ✅ S053 R6: downloaded
+Downloading EEGBCI data
+Download complete in 02m37s (2.4 MB)
+[313/654] ✅ S052 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m28s (2.4 MB)
+[314/654] ✅ S053 R13: downloaded
+Downloading EEGBCI data
+[315/654] ❌ S053 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S053/S053R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf250>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m26s (2.4 MB)
+[316/654] ✅ S054 R6: downloaded
+Downloading EEGBCI data
+Download complete in 02m34s (2.4 MB)
+[317/654] ✅ S052 R13: downloaded
+Downloading EEGBCI data
+[318/654] ❌ S054 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S054/S054R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb390>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[319/654] ❌ S054 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S054/S054R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedefd0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m59s (2.4 MB)
+[320/654] ✅ S054 R9: downloaded
+Downloading EEGBCI data
+Download complete in 02m07s (2.4 MB)
+[321/654] ✅ S053 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m27s (2.4 MB)
+[322/654] ✅ S055 R5: downloaded
+Downloading EEGBCI data
+Download complete in 02m04s (2.4 MB)
+[323/654] ✅ S054 R10: downloaded
+Downloading EEGBCI data
+[324/654] ❌ S054 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S054/S054R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedee90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m34s (2.4 MB)
+[325/654] ✅ S053 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m31s (2.4 MB)
+[326/654] ✅ S055 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m27s (2.4 MB)
+[327/654] ✅ S055 R13: downloaded
+Downloading EEGBCI data
+[328/654] ❌ S055 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S055/S055R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb750>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m28s (2.4 MB)
+[329/654] ✅ S056 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m31s (2.4 MB)
+[330/654] ✅ S055 R14: downloaded
+Downloading EEGBCI data
+[331/654] ❌ S056 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S056/S056R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeded50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m27s (2.4 MB)
+[332/654] ✅ S055 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m30s (2.4 MB)
+[333/654] ✅ S056 R14: downloaded
+Downloading EEGBCI data
+Download complete in 02m00s (2.4 MB)
+[334/654] ✅ S056 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m27s (2.5 MB)
+[335/654] ✅ S057 R5: downloaded
+Downloading EEGBCI data
+[336/654] ❌ S057 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S057/S057R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf250>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[337/654] ❌ S057 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S057/S057R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf610>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[338/654] ❌ S057 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S057/S057R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb890>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m36s (2.4 MB)
+[339/654] ✅ S056 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m56s (2.5 MB)
+[340/654] ✅ S057 R9: downloaded
+Downloading EEGBCI data
+[341/654] ❌ S057 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S057/S057R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede350>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m32s (2.4 MB)
+[342/654] ✅ S056 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m23s (2.4 MB)
+[343/654] ✅ S058 R9: downloaded
+Downloading EEGBCI data
+[344/654] ❌ S058 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S058/S058R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede5d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[345/654] ❌ S058 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S058/S058R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc7d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m51s (2.4 MB)
+[346/654] ✅ S058 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[347/654] ✅ S058 R14: downloaded
+Downloading EEGBCI data
+[348/654] ❌ S059 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S059/S059R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede710>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[349/654] ❌ S059 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S059/S059R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc690>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[350/654] ✅ S059 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m53s (2.4 MB)
+[351/654] ✅ S059 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m54s (2.4 MB)
+[352/654] ✅ S059 R6: downloaded
+Downloading EEGBCI data
+Download complete in 02m28s (2.4 MB)
+[353/654] ✅ S058 R13: downloaded
+Downloading EEGBCI data
+[354/654] ❌ S060 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S060/S060R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbc50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[355/654] ❌ S060 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S060/S060R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd6d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[356/654] ❌ S060 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S060/S060R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedcf50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[357/654] ❌ S060 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S060/S060R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeddd10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m22s (2.4 MB)
+[358/654] ✅ S059 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.5 MB)
+[359/654] ✅ S061 R6: downloaded
+Downloading EEGBCI data
+Download complete in 02m24s (2.4 MB)
+[360/654] ✅ S060 R5: downloaded
+Downloading EEGBCI data
+[361/654] ❌ S061 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S061/S061R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70217fe56c10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m53s (2.5 MB)
+[362/654] ✅ S061 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[363/654] ✅ S062 R5: downloaded
+Downloading EEGBCI data
+Download complete in 02m22s (2.4 MB)
+[364/654] ✅ S060 R14: downloaded
+Downloading EEGBCI data
+Download complete in 02m25s (2.5 MB)
+[365/654] ✅ S061 R5: downloaded
+Downloading EEGBCI data
+[366/654] ❌ S061 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S061/S061R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb890>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[367/654] ✅ S062 R9: downloaded
+Downloading EEGBCI data
+[368/654] ❌ S062 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S062/S062R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeddd10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[369/654] ❌ S062 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S062/S062R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70217fe56c10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[370/654] ✅ S063 R6: downloaded
+Downloading EEGBCI data
+Download complete in 02m27s (2.5 MB)
+[371/654] ✅ S061 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[372/654] ✅ S063 R13: downloaded
+Downloading EEGBCI data
+Download complete in 02m21s (2.4 MB)
+[373/654] ✅ S062 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[374/654] ✅ S064 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m54s (2.4 MB)
+[375/654] ✅ S063 R9: downloaded
+Downloading EEGBCI data
+[376/654] ❌ S063 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S063/S063R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc050>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[377/654] ✅ S064 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[378/654] ✅ S064 R9: downloaded
+Downloading EEGBCI data
+Download complete in 02m22s (2.4 MB)
+[379/654] ✅ S062 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m29s (2.5 MB)
+[380/654] ✅ S064 R6: downloaded
+Downloading EEGBCI data
+Download complete in 02m23s (2.4 MB)
+[381/654] ✅ S063 R5: downloaded
+Downloading EEGBCI data
+[382/654] ❌ S064 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S064/S064R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedde50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[383/654] ❌ S065 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S065/S065R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbb10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m26s (2.4 MB)
+[384/654] ✅ S063 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.5 MB)
+[385/654] ✅ S065 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.5 MB)
+[386/654] ✅ S065 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m55s (2.5 MB)
+[387/654] ✅ S065 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.5 MB)
+[388/654] ✅ S066 R5: downloaded
+Downloading EEGBCI data
+[389/654] ❌ S065 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S065/S065R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede850>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m29s (2.4 MB)
+[390/654] ✅ S064 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m24s (2.5 MB)
+[391/654] ✅ S066 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m24s (2.5 MB)
+[392/654] ✅ S066 R10: downloaded
+Downloading EEGBCI data
+[393/654] ❌ S065 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S065/S065R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeddd10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[394/654] ❌ S066 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S066/S066R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede990>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[395/654] ❌ S067 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S067/S067R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70217fe565d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m54s (2.5 MB)
+[396/654] ✅ S066 R13: downloaded
+Downloading EEGBCI data
+Download complete in 02m22s (2.4 MB)
+[397/654] ✅ S067 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[398/654] ✅ S067 R14: downloaded
+Downloading EEGBCI data
+Download complete in 02m25s (2.5 MB)
+[399/654] ✅ S066 R14: downloaded
+Downloading EEGBCI data
+[400/654] ❌ S067 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S067/S067R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb890>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m16s (2.4 MB)
+[401/654] ✅ S068 R13: downloaded
+Downloading EEGBCI data
+[402/654] ❌ S067 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S067/S067R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb9d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[403/654] ❌ S068 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S068/S068R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf110>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[404/654] ❌ S068 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S068/S068R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedcf50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[405/654] ❌ S068 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S068/S068R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedde50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[406/654] ❌ S068 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S068/S068R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc550>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[407/654] ❌ S069 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S069/S069R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeded50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[408/654] ❌ S069 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S069/S069R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedda90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m25s (2.4 MB)
+[409/654] ✅ S067 R9: downloaded
+Downloading EEGBCI data
+[410/654] ❌ S069 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S069/S069R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb390>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m39s (2.4 MB)
+[411/654] ✅ S069 R10: downloaded
+Downloading EEGBCI data
+Download complete in 02m23s (2.4 MB)
+[412/654] ✅ S068 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+[413/654] ✅ S069 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[414/654] ✅ S070 R10: downloaded
+Downloading EEGBCI data
+[415/654] ❌ S069 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S069/S069R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb390>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[416/654] ❌ S070 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S070/S070R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb890>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[417/654] ❌ S070 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S070/S070R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbc50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[418/654] ❌ S071 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S071/S071R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede850>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[419/654] ❌ S071 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S071/S071R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf110>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m54s (2.4 MB)
+[420/654] ✅ S070 R9: downloaded
+Downloading EEGBCI data
+[421/654] ❌ S071 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S071/S071R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc550>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m59s (2.5 MB)
+[422/654] ✅ S071 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[423/654] ✅ S072 R6: downloaded
+Downloading EEGBCI data
+Download complete in 02m23s (2.4 MB)
+[424/654] ✅ S070 R13: downloaded
+Downloading EEGBCI data
+[425/654] ❌ S072 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S072/S072R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf610>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m26s (2.4 MB)
+[426/654] ✅ S070 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m23s (2.4 MB)
+Downloading EEGBCI data
+[427/654] ✅ S072 R9: downloaded
+Download complete in 02m34s (2.5 MB)
+[428/654] ✅ S071 R5: downloaded
+Downloading EEGBCI data
+[429/654] ❌ S072 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S072/S072R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd6d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[430/654] ❌ S072 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S072/S072R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedcb90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[431/654] ❌ S073 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S073/S073R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd950>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m28s (2.5 MB)
+[432/654] ✅ S071 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m51s (2.4 MB)
+[433/654] ✅ S072 R14: downloaded
+Downloading EEGBCI data
+[434/654] ❌ S073 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S073/S073R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf890>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m47s (2.4 MB)
+[435/654] ✅ S073 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[436/654] ✅ S074 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[437/654] ✅ S074 R6: downloaded
+Downloading EEGBCI data
+[438/654] ❌ S073 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S073/S073R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc410>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m46s (2.4 MB)
+[439/654] ✅ S073 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+[440/654] ✅ S074 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[441/654] ✅ S074 R14: downloaded
+Downloading EEGBCI data
+Download complete in 02m10s (2.4 MB)
+[442/654] ✅ S073 R9: downloaded
+Downloading EEGBCI data
+[443/654] ❌ S074 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S074/S074R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf110>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[444/654] ❌ S074 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S074/S074R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc190>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[445/654] ❌ S075 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S075/S075R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedda90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[446/654] ❌ S075 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S075/S075R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd310>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[447/654] ❌ S075 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S075/S075R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc690>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[448/654] ✅ S076 R5: downloaded
+Downloading EEGBCI data
+[449/654] ❌ S075 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S075/S075R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc2d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[450/654] ✅ S076 R14: downloaded
+Downloading EEGBCI data
+Download complete in 02m20s (2.4 MB)
+[451/654] ✅ S075 R5: downloaded
+Downloading EEGBCI data
+Download complete in 02m20s (2.4 MB)
+[452/654] ✅ S075 R6: downloaded
+Downloading EEGBCI data
+[453/654] ❌ S076 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S076/S076R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede0d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[454/654] ❌ S076 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S076/S076R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc410>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[455/654] ❌ S076 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S076/S076R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70217fe565d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[456/654] ❌ S077 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S077/S077R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb890>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[457/654] ❌ S077 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S077/S077R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb9d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[458/654] ❌ S077 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S077/S077R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbed0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m29s (2.4 MB)
+[459/654] ✅ S077 R13: downloaded
+Downloading EEGBCI data
+Download complete in 02m26s (2.4 MB)
+[460/654] ✅ S076 R6: downloaded
+Downloading EEGBCI data
+[461/654] ❌ S077 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S077/S077R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc550>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[462/654] ❌ S078 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S078/S078R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbd90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m21s (2.4 MB)
+[463/654] ✅ S077 R10: downloaded
+Downloading EEGBCI data
+[464/654] ❌ S078 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S078/S078R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb750>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[465/654] ✅ S078 R13: downloaded
+Downloading EEGBCI data
+[466/654] ❌ S078 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S078/S078R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede210>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[467/654] ❌ S079 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S079/S079R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc690>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[468/654] ❌ S079 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S079/S079R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc190>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[469/654] ❌ S079 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S079/S079R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc410>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[470/654] ❌ S079 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S079/S079R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfd90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m21s (2.4 MB)
+[471/654] ✅ S078 R5: downloaded
+Downloading EEGBCI data
+[472/654] ❌ S079 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S079/S079R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfc50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[473/654] ✅ S080 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m54s (2.5 MB)
+[474/654] ✅ S079 R14: downloaded
+Downloading EEGBCI data
+[475/654] ❌ S080 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S080/S080R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd310>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m30s (2.4 MB)
+[476/654] ✅ S078 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[477/654] ✅ S080 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m36s (2.4 MB)
+[478/654] ✅ S080 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[479/654] ✅ S081 R5: downloaded
+Downloading EEGBCI data
+[480/654] ❌ S080 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S080/S080R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedda90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[481/654] ❌ S080 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S080/S080R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70217fe565d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[482/654] ❌ S081 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S081/S081R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc2d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+[483/654] ✅ S081 R10: downloaded
+Downloading EEGBCI data
+[484/654] ❌ S081 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S081/S081R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf610>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[485/654] ✅ S082 R5: downloaded
+Downloading EEGBCI data
+[486/654] ❌ S081 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S081/S081R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeded50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[487/654] ❌ S081 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S081/S081R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedee90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[488/654] ❌ S082 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S082/S082R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeddd10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[489/654] ❌ S082 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S082/S082R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedcb90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[490/654] ❌ S082 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S082/S082R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfb10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m19s (2.5 MB)
+[491/654] ✅ S083 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.5 MB)
+[492/654] ✅ S083 R9: downloaded
+Downloading EEGBCI data
+[493/654] ❌ S082 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S082/S082R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc550>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[494/654] ❌ S083 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S083/S083R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede710>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[495/654] ❌ S083 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S083/S083R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbc50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[496/654] ❌ S083 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S083/S083R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedde50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[497/654] ❌ S083 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S083/S083R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc690>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[498/654] ❌ S084 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S084/S084R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede210>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[499/654] ❌ S084 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S084/S084R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedee90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[500/654] ❌ S084 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S084/S084R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfc50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m26s (2.4 MB)
+[501/654] ✅ S082 R13: downloaded
+Downloading EEGBCI data
+Download complete in 02m02s (2.4 MB)
+[502/654] ✅ S084 R5: downloaded
+Downloading EEGBCI data
+[503/654] ❌ S085 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S085/S085R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf250>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[504/654] ✅ S085 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m49s (2.4 MB)
+[505/654] ✅ S084 R13: downloaded
+Downloading EEGBCI data
+[506/654] ❌ S085 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S085/S085R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc550>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[507/654] ❌ S085 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S085/S085R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedcf50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[508/654] ❌ S085 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S085/S085R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70217fe565d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m59s (2.4 MB)
+[509/654] ✅ S085 R6: downloaded
+Downloading EEGBCI data
+Download complete in 02m29s (2.4 MB)
+[510/654] ✅ S084 R14: downloaded
+Downloading EEGBCI data
+[511/654] ❌ S086 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S086/S086R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbc50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m39s (2.5 MB)
+[512/654] ✅ S086 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[513/654] ✅ S087 R5: downloaded
+Downloading EEGBCI data
+[514/654] ❌ S086 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S086/S086R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfc50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[515/654] ❌ S086 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S086/S086R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf110>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[516/654] ❌ S086 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S086/S086R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeddd10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[517/654] ✅ S087 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m57s (2.5 MB)
+[518/654] ✅ S086 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m24s (2.4 MB)
+[519/654] ✅ S087 R9: downloaded
+Downloading EEGBCI data
+[520/654] ❌ S087 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S087/S087R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc910>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m06s (2.0 MB)
+[521/654] ✅ S088 R14: downloaded
+Downloading EEGBCI data
+[522/654] ❌ S087 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S087/S087R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc2d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m57s (2.4 MB)
+[523/654] ✅ S087 R10: downloaded
+Downloading EEGBCI data
+[524/654] ❌ S088 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S088/S088R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede210>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[525/654] ❌ S088 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S088/S088R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc190>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[526/654] ❌ S088 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S088/S088R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf890>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m34s (2.0 MB)
+[527/654] ✅ S088 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m36s (2.0 MB)
+[528/654] ✅ S088 R13: downloaded
+Downloading EEGBCI data
+[529/654] ❌ S089 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S089/S089R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeddbd0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[530/654] ❌ S089 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S089/S089R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd090>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[531/654] ✅ S089 R14: downloaded
+Downloading EEGBCI data
+[532/654] ❌ S089 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S089/S089R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede850>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[533/654] ❌ S089 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S089/S089R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc690>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[534/654] ❌ S090 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S090/S090R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb890>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m54s (2.4 MB)
+[535/654] ✅ S090 R5: downloaded
+Downloading EEGBCI data
+[536/654] ❌ S090 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S090/S090R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedda90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[537/654] ❌ S090 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S090/S090R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc190>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[538/654] ❌ S090 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S090/S090R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede5d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[539/654] ❌ S090 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S090/S090R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedcb90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m33s (2.4 MB)
+[540/654] ✅ S089 R6: downloaded
+Downloading EEGBCI data
+[541/654] ❌ S091 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S091/S091R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbb10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[542/654] ❌ S091 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S091/S091R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede210>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m05s (2.0 MB)
+[543/654] ✅ S092 R5: downloaded
+Downloading EEGBCI data
+[544/654] ❌ S091 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S091/S091R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc550>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[545/654] ❌ S091 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S091/S091R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedcf50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[546/654] ❌ S091 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S091/S091R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd810>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[547/654] ❌ S092 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S092/S092R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf4d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m04s (2.0 MB)
+[548/654] ✅ S092 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m54s (2.4 MB)
+[549/654] ✅ S091 R14: downloaded
+Downloading EEGBCI data
+[550/654] ❌ S092 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S092/S092R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedda90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m06s (2.0 MB)
+[551/654] ✅ S092 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+Downloading EEGBCI data
+[552/654] ✅ S093 R10: downloaded
+[553/654] ❌ S093 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S093/S093R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedee90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[554/654] ❌ S093 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S093/S093R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedca50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[555/654] ❌ S093 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S093/S093R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd090>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m49s (2.4 MB)
+[556/654] ✅ S093 R5: downloaded
+Downloading EEGBCI data
+Downloading EEGBCI data
+[557/654] ❌ S093 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S093/S093R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf610>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+[558/654] ❌ S094 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S094/S094R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede850>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[559/654] ❌ S094 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S094/S094R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede490>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[560/654] ❌ S094 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S094/S094R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfb10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m16s (2.0 MB)
+[561/654] ✅ S092 R14: downloaded
+Downloading EEGBCI data
+[562/654] ❌ S094 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S094/S094R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfd90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[563/654] ❌ S094 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S094/S094R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc2d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[564/654] ❌ S095 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S095/S095R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf4d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[565/654] ❌ S095 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S095/S095R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc690>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[566/654] ❌ S095 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S095/S095R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd590>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[567/654] ❌ S095 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S095/S095R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeded50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[568/654] ❌ S095 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S095/S095R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfed0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[569/654] ❌ S095 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S095/S095R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede490>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m29s (2.4 MB)
+[570/654] ✅ S094 R10: downloaded
+Downloading EEGBCI data
+[571/654] ❌ S096 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S096/S096R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede850>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[572/654] ❌ S096 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S096/S096R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede710>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[573/654] ❌ S096 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S096/S096R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd090>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[574/654] ❌ S096 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S096/S096R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf610>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[575/654] ❌ S096 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S096/S096R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfc50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[576/654] ✅ S097 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m19s (2.4 MB)
+[577/654] ✅ S097 R6: downloaded
+Downloading EEGBCI data
+Download complete in 01m56s (2.5 MB)
+[578/654] ✅ S096 R6: downloaded
+Downloading EEGBCI data
+[579/654] ❌ S097 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S097/S097R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc190>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[580/654] ❌ S097 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S097/S097R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede850>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[581/654] ❌ S097 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S097/S097R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc910>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[582/654] ❌ S098 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S098/S098R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf250>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[583/654] ❌ S098 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S098/S098R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedec10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[584/654] ❌ S098 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S098/S098R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd590>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[585/654] ❌ S098 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S098/S098R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc550>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m28s (2.4 MB)
+[586/654] ✅ S098 R14: downloaded
+Downloading EEGBCI data
+[587/654] ❌ S098 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S098/S098R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70217fe56c10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m29s (2.4 MB)
+[588/654] ✅ S099 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m20s (2.4 MB)
+[589/654] ✅ S099 R9: downloaded
+Downloading EEGBCI data
+Download complete in 01m17s (2.4 MB)
+[590/654] ✅ S099 R10: downloaded
+Downloading EEGBCI data
+Download complete in 02m21s (2.4 MB)
+[591/654] ✅ S097 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m18s (2.4 MB)
+[592/654] ✅ S099 R13: downloaded
+Downloading EEGBCI data
+[593/654] ❌ S099 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S099/S099R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedcf50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[594/654] ❌ S099 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S099/S099R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc7d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[595/654] ❌ S100 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S100/S100R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf110>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[596/654] ❌ S100 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S100/S100R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd6d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[597/654] ❌ S100 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S100/S100R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede990>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m19s (2.5 MB)
+[598/654] ✅ S101 R9: downloaded
+Downloading EEGBCI data
+[599/654] ❌ S100 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S100/S100R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb390>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[600/654] ❌ S100 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S100/S100R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbb10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m20s (2.5 MB)
+[601/654] ✅ S101 R10: downloaded
+Downloading EEGBCI data
+[602/654] ❌ S101 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S101/S101R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c5b4190>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m26s (2.5 MB)
+[603/654] ✅ S101 R13: downloaded
+Downloading EEGBCI data
+[604/654] ❌ S101 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S101/S101R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70217fe56c10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[605/654] ❌ S101 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S101/S101R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede5d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+[606/654] ❌ S102 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S102/S102R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede710>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Downloading EEGBCI data
+[607/654] ❌ S102 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S102/S102R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeddbd0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[608/654] ❌ S102 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S102/S102R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf610>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m22s (2.4 MB)
+[609/654] ✅ S102 R10: downloaded
+Downloading EEGBCI data
+Download complete in 02m09s (2.0 MB)
+[610/654] ✅ S100 R14: downloaded
+Downloading EEGBCI data
+[611/654] ❌ S102 R13: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S102/S102R13.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedcf50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[612/654] ❌ S102 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S102/S102R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedde50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m21s (2.5 MB)
+[613/654] ✅ S103 R6: downloaded
+Downloading EEGBCI data
+[614/654] ❌ S103 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S103/S103R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf250>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m21s (2.5 MB)
+[615/654] ✅ S103 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m29s (2.5 MB)
+[616/654] ✅ S103 R10: downloaded
+Downloading EEGBCI data
+[617/654] ❌ S103 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S103/S103R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc050>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[618/654] ❌ S104 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S104/S104R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cb750>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 24s (0.7 MB)
+[619/654] ✅ S106 R5: downloaded
+Downloading EEGBCI data
+Download complete in 01m21s (2.4 MB)
+[620/654] ✅ S105 R5: downloaded
+Downloading EEGBCI data
+[621/654] ❌ S104 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S104/S104R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc690>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+[622/654] ❌ S104 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S104/S104R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede0d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Downloading EEGBCI data
+[623/654] ❌ S104 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S104/S104R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eeded50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m55s (2.5 MB)
+[624/654] ✅ S103 R14: downloaded
+Downloading EEGBCI data
+Download complete in 01m52s (2.4 MB)
+[625/654] ✅ S104 R6: downloaded
+Downloading EEGBCI data
+[626/654] ❌ S105 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S105/S105R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedd950>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[627/654] ❌ S105 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S105/S105R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedca50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 02m26s (2.4 MB)
+[628/654] ✅ S104 R13: downloaded
+Downloading EEGBCI data
+Download complete in 01m44s (2.4 MB)
+[629/654] ✅ S105 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m41s (2.4 MB)
+[630/654] ✅ S105 R14: downloaded
+Downloading EEGBCI data
+[631/654] ❌ S106 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S106/S106R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede490>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[632/654] ❌ S106 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S106/S106R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf250>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[633/654] ❌ S106 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S106/S106R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c5b4410>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m57s (2.4 MB)
+[634/654] ✅ S105 R13: downloaded
+Downloading EEGBCI data
+[635/654] ❌ S106 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S106/S106R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70215c1cbb10>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+Download complete in 01m23s (2.5 MB)
+[636/654] ✅ S107 R10: downloaded
+Downloading EEGBCI data
+Download complete in 01m28s (2.5 MB)
+[637/654] ✅ S107 R6: downloaded
+Downloading EEGBCI data
+[638/654] ❌ S107 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S107/S107R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede5d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Downloading EEGBCI data
+[639/654] ❌ S107 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S107/S107R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfd90>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+[640/654] ❌ S108 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S108/S108R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedfc50>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Download complete in 01m59s (2.5 MB)
+[641/654] ✅ S107 R5: downloaded
+Download complete in 02m06s (2.5 MB)
+[642/654] ✅ S107 R13: downloaded
+Download complete in 02m29s (2.5 MB)
+[643/654] ✅ S106 R13: downloaded
+[644/654] ❌ S108 R9: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S108/S108R09.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedc2d0>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Download complete in 01m19s (2.4 MB)
+[645/654] ✅ S109 R13: downloaded
+[646/654] ❌ S109 R5: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S109/S109R05.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf110>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+[647/654] ❌ S109 R6: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S109/S109R06.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eede990>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Download complete in 01m50s (2.4 MB)
+[648/654] ✅ S108 R10: downloaded
+[649/654] ❌ S109 R10: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S109/S109R10.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf250>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+[650/654] ❌ S109 R14: HTTPSConnectionPool(host='physionet.org', port=443): Max retries exceeded with url: /files/eegmmidb/1.0.0/S109/S109R14.edf (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x70213eedf890>, 'Connection to physionet.org timed out. (connect timeout=30)'))
+Download complete in 02m23s (2.4 MB)
+[651/654] ✅ S108 R6: downloaded
+Download complete in 01m51s (2.4 MB)
+[652/654] ✅ S109 R9: downloaded
+Download complete in 02m22s (2.4 MB)
+[653/654] ✅ S108 R14: downloaded
+Download complete in 02m27s (2.4 MB)
+[654/654] ✅ S108 R13: downloaded
+Done. Successful downloads: 441/654
