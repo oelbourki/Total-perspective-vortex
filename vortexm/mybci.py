@@ -1,14 +1,3 @@
-#!/usr/bin/env python3
-"""
-Unified CLI for the vortexm implementation
-Supports: train, predict, aggregate scoring across subjects/experiments.
-
-Examples:
-  python mybci.py 4 14 train
-  python mybci.py 4 14 predict
-  python mybci.py            # aggregate over subjects & experiments
-"""
-
 from __future__ import annotations
 
 import sys
@@ -20,7 +9,7 @@ from typing import List, Dict
 
 # Ensure package imports work when run as a script (python vortexm/mybci.py)
 if __package__ in (None, ""):
-    sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+	sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from vortexm.data import DataProcessor
 from vortexm.pipeline import BCIPipeline
@@ -29,8 +18,8 @@ from vortexm.hyperparameter_tuner import tune
 
 
 def run_train(subject_id: int, experiment_key: str, visualize: bool = False,
-              feature_extractor: str = 'bandpower', reducer: str = 'pca',
-              classifier: str = 'svm', n_components: int = 4, jobs: int = 1) -> None:
+			  feature_extractor: str = 'bandpower', reducer: str = 'pca',
+			  classifier: str = 'svm', n_components: int = 4, jobs: int = 1) -> None:
 	data = DataProcessor().load_subject(subject_id, experiment_key)
 	if visualize:
 		DataProcessor().visualize(data)
@@ -38,38 +27,41 @@ def run_train(subject_id: int, experiment_key: str, visualize: bool = False,
 	pipeline = BCIPipeline(feature_extractor=feature_extractor, reducer=reducer, classifier=classifier, n_components=n_components, sfreq=data['sfreq'], use_advanced_features=(feature_extractor == 'advanced'))
 	pipeline.fit(X, y)
 	scores = pipeline.cross_validate(X, y, cv=10, n_jobs=jobs)
-	pipeline.save(f"pipeline_{subject_id}_{experiment_key}_{feature_extractor}_{reducer}_{classifier}_{n_components}.joblib")
+	pipeline.save(f"models/pipeline_{subject_id}_{experiment_key}_{feature_extractor}_{reducer}_{classifier}_{n_components}.joblib")
 	print(np.array2string(scores, precision=4))
 	print(f"cross_val_score: {scores.mean():.4f}")
 
 
 def run_predict(subject_id: int, experiment_key: str, realtime: bool = False, visualize: bool = False,
-                feature_extractor: str = 'bandpower', reducer: str = 'pca', classifier: str = 'svm',
-                n_components: int = 4) -> None:
+				feature_extractor: str = 'bandpower', reducer: str = 'pca', classifier: str = 'svm',
+				n_components: int = 4) -> None:
 	data = DataProcessor().load_subject(subject_id, experiment_key)
 	if visualize:
 		DataProcessor().visualize(data)
 	X, y = data['X'], data['y']
 	pipeline = BCIPipeline(feature_extractor=feature_extractor, reducer=reducer, classifier=classifier, n_components=n_components, sfreq=data['sfreq'], use_advanced_features=(feature_extractor == 'advanced'))
-	pipeline.fit(X, y)
-	preds = pipeline.predict(X)
-	correct = preds == y
-	for i in range(len(y)):
-		print(f"epoch {i:02d}:        [{int(preds[i])}]    [{int(y[i])}] equal? {bool(correct[i])}")
-	acc = correct.mean()
-	print(f"Accuracy: {acc:.4f}")
+	if os.path.exists(f"models/pipeline_{subject_id}_{experiment_key}_{feature_extractor}_{reducer}_{classifier}_{n_components}.joblib"):
+		pipeline.load(f"models/pipeline_{subject_id}_{experiment_key}_{feature_extractor}_{reducer}_{classifier}_{n_components}.joblib")
+	else:
+		pipeline.fit(X, y)
+	if not realtime:
+		preds = pipeline.predict(X)
+		correct = preds == y
+		for i in range(len(y)):
+			print(f"epoch {i:02d}:        [{int(preds[i])}]    [{int(y[i])}] equal? {bool(correct[i])}")
+		acc = correct.mean()
+		print(f"Accuracy: {acc:.4f}")
 	if realtime:
 		print("\nRunning real-time simulation...")
 		rtp = SimulatedRealTimePredictor(pipeline, DataProcessor(), subject_id, experiment_key)
-		rtp.simulate(duration=10.0, epoch_interval=1.0)
+		rtp.simulate(duration=50, epoch_interval=1.0)
 
 
-def run_aggregate(subject_ids: List[int], experiments: List[str], use_cv: bool = False,
-                  feature_extractor: str = 'bandpower', reducer: str = 'pca', classifier: str = 'svm',
-                  n_components: int = 4, jobs: int = 1) -> Dict[str, float]:
+def run_aggregate(subject_ids: List[int], experiments: List[str],
+				  feature_extractor: str = 'bandpower', reducer: str = 'pca', classifier: str = 'svm',
+				  n_components: int = 4, jobs: int = 1, cv_folds: int = 10) -> Dict[str, float]:
 	dp = DataProcessor()
 	results: Dict[str, List[float]] = {exp: [] for exp in experiments}
-	from sklearn.model_selection import train_test_split
 	for exp in experiments:
 		for sid in subject_ids:
 			try:
@@ -77,10 +69,6 @@ def run_aggregate(subject_ids: List[int], experiments: List[str], use_cv: bool =
 			except Exception as e:
 				continue
 			X, y = data['X'], data['y']
-			# Split data: 80% for fitting, 20% for test
-			X_train, X_test, y_train, y_test = train_test_split(
-				X, y, test_size=0.2, random_state=42, shuffle=True, stratify=y if len(np.unique(y)) > 1 else None
-			)
 			pipeline = BCIPipeline(
 				feature_extractor=feature_extractor,
 				reducer=reducer,
@@ -89,12 +77,9 @@ def run_aggregate(subject_ids: List[int], experiments: List[str], use_cv: bool =
 				sfreq=data['sfreq'],
 				use_advanced_features=(feature_extractor == 'advanced')
 			)
-			pipeline.fit(X_train, y_train)
-			if use_cv:
-				scores = pipeline.cross_validate(X_train, y_train, cv=5, n_jobs=jobs)
-				acc = float(scores.mean())
-			else:
-				acc = float(pipeline.score(X_test, y_test))
+			# Always evaluate with CV to avoid leakage
+			scores = pipeline.cross_validate(X, y, cv=cv_folds, n_jobs=jobs)
+			acc = float(scores.mean())
 			print(f"experiment {exp}: subject {sid:03d}: accuracy = {acc:.4f}")
 			results[exp].append(acc)
 	# Means per experiment
@@ -119,7 +104,8 @@ def parse_args(argv: List[str]) -> argparse.Namespace:
 	parser.add_argument('--aggregate4', action='store_true', help='Aggregate over 4 types (marking sheet)')
 	parser.add_argument('--realtime', action='store_true', help='Simulate real-time prediction')
 	parser.add_argument('--visualize', action='store_true', help='Visualize raw vs filtered and PSD')
-	parser.add_argument('--cv', action='store_true', help='Use CV for aggregate scoring (never-learned data)')
+	parser.add_argument('--cv', action='store_true', help='Use CV for aggregate scoring (deprecated, CV is now always used)')
+	parser.add_argument('--cv-folds', type=int, default=10, help='Number of CV folds (default: 10)')
 	parser.add_argument('--tune', action='store_true', help='Run hyperparameter tuning (grid search)')
 	parser.add_argument('--quiet-mne', action='store_true', help='Hide MNE loading/filtering logs')
 	parser.add_argument('--jobs', type=int, default=24, help='Parallel jobs for cross-validation')
@@ -166,7 +152,7 @@ def main(argv: List[str]) -> int:
 			# Standard single-pipeline training with configurable components
 			run_train(
 				args.subject,
-                args.experiment,
+				args.experiment,
 				visualize=bool(getattr(args, 'visualize', False)),
 				feature_extractor=str(getattr(args, 'feature_extractor', 'bandpower')),
 				reducer=str(getattr(args, 'reducer', 'pca')),
@@ -178,7 +164,7 @@ def main(argv: List[str]) -> int:
 		elif args.mode == 'predict':
 			run_predict(
 				args.subject,
-                args.experiment,
+				args.experiment,
 				realtime=bool(getattr(args, 'realtime', False)),
 				visualize=bool(getattr(args, 'visualize', False)),
 			)

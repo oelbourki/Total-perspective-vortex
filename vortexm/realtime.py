@@ -28,6 +28,7 @@ class SimulatedRealTimePredictor:
         start = time.time()
         self.predictions = []
         epoch_idx = 0
+        accs = []
         print(f"Starting real-time simulation for {duration:.1f}s (interval {epoch_interval:.1f}s)...")
         while (time.time() - start) < duration and epoch_idx < len(self.epochs):
             epoch_data = self.epochs[epoch_idx].get_data()[0]
@@ -42,9 +43,12 @@ class SimulatedRealTimePredictor:
                 'within_2s': bool(elapsed <= 2.0),
             }
             self.predictions.append(rec)
-            print(f"epoch {epoch_idx:02d}: pred={rec['prediction']} true={rec['true_label']} time={elapsed:.3f}s within_2s={rec['within_2s']}")
+            # print(f"epoch {epoch_idx:02d}: pred={rec['prediction']} true={rec['true_label']} time={elapsed:.3f}s within_2s={rec['within_2s']}")
+            print(f"epoch {epoch_idx:02d}:        [{rec['prediction']}]    [{rec['true_label']}] equal? {rec['prediction'] == rec['true_label']}")
+            accs.append(rec['prediction'] == rec['true_label'])
             epoch_idx += 1
             time.sleep(epoch_interval)
+        print(f"Accuracy: {np.mean(accs):.4f}")
         return self.predictions
 
 #!/usr/bin/env python3
