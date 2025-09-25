@@ -15,6 +15,7 @@ from mne.datasets import eegbci
 from mne import events_from_annotations, pick_types
 from mne.channels import make_standard_montage
 from typing import Dict, List, Tuple, Optional
+import sys
 from pathlib import Path
 
 
@@ -38,6 +39,11 @@ class DataProcessor:
 		}
 
 	def load_subject(self, subject_id: int, experiment: str = "imagery_vs_action__feet") -> Dict:
+		# Validate experiment key early; exit gracefully with available list
+		if experiment not in self.experiments:
+			available = ", ".join(sorted(self.experiments.keys()))
+			print(f"Unknown experiment '{experiment}'.\nAvailable experiments: {available}")
+			sys.exit(2)
 		raw = self._load_raw(subject_id)
 		raw = self._preprocess(raw)
 		epochs, labels = self._extract_epochs(raw, experiment)
@@ -160,5 +166,75 @@ class DataProcessor:
 		if save_path:
 			plt.savefig(save_path, dpi=300, bbox_inches='tight')
 		plt.show()
+
+		# Additional overviews: channel x time (heatmaps) and spectra (raw vs filtered)
+		try:
+			# Load continuous raw (unfiltered) for comparison
+			cont_raw = self._load_raw(data['subject_id'])
+			sfreq = float(cont_raw.info['sfreq'])
+			# Take up to 10 seconds segment
+			max_seconds = 10.0
+			nsamp = int(min(max_seconds * sfreq, cont_raw.n_times))
+			raw_seg = cont_raw.get_data()[:, : nsamp]
+			# Filtered segment from first epoch (already preprocessed)
+			filt_epoch = raw_data[0]
+			nsamp_f = min(nsamp, filt_epoch.shape[1])
+			filt_seg = filt_epoch[:, : nsamp_f]
+			# Time axes
+			t_raw = np.arange(nsamp) / sfreq
+			t_filt = np.arange(nsamp_f) / sfreq
+			# Time-domain heatmaps
+			fig2, (ax_t1, ax_t2) = plt.subplots(1, 2, figsize=(16, 6), sharey=True)
+			im1 = ax_t1.imshow(raw_seg, aspect='auto', extent=[t_raw[0], t_raw[-1] if nsamp>1 else 0, raw_seg.shape[0], 0], cmap='viridis')
+			ax_t1.set_title('Raw signals (channels x time)')
+			ax_t1.set_xlabel('Time (s)'); ax_t1.set_ylabel('Channel')
+			plt.colorbar(im1, ax=ax_t1, fraction=0.046, pad=0.04)
+			im2 = ax_t2.imshow(filt_seg, aspect='auto', extent=[t_filt[0], t_filt[-1] if nsamp_f>1 else 0, filt_seg.shape[0], 0], cmap='viridis')
+			ax_t2.set_title('Filtered signals (8–40 Hz)')
+			ax_t2.set_xlabel('Time (s)')
+			plt.colorbar(im2, ax=ax_t2, fraction=0.046, pad=0.04)
+			plt.tight_layout(); plt.show()
+
+			# Frequency-domain heatmaps (magnitude spectrum)
+			fmax = 60.0
+			# Raw spectrum
+			raw_fft = np.abs(np.fft.rfft(raw_seg, axis=1))
+			freqs_r = np.fft.rfftfreq(raw_seg.shape[1], d=1.0 / sfreq)
+			mask_r = freqs_r <= fmax
+			# Filtered spectrum
+			filt_fft = np.abs(np.fft.rfft(filt_seg, axis=1))
+			freqs_f = np.fft.rfftfreq(filt_seg.shape[1], d=1.0 / sfreq)
+			mask_f = freqs_f <= fmax
+			fig3, (ax_f1, ax_f2) = plt.subplots(1, 2, figsize=(16, 6), sharey=True)
+			im3 = ax_f1.imshow(raw_fft[:, mask_r], aspect='auto', extent=[float(freqs_r[mask_r][0]), float(freqs_r[mask_r][-1]), raw_fft.shape[0], 0], cmap='magma')
+			ax_f1.set_title('Raw magnitude spectrum (channels x Hz)')
+			ax_f1.set_xlabel('Frequency (Hz)'); ax_f1.set_ylabel('Channel')
+			plt.colorbar(im3, ax=ax_f1, fraction=0.046, pad=0.04)
+			im4 = ax_f2.imshow(filt_fft[:, mask_f], aspect='auto', extent=[float(freqs_f[mask_f][0]), float(freqs_f[mask_f][-1]), filt_fft.shape[0], 0], cmap='magma')
+			ax_f2.set_title('Filtered magnitude spectrum (8–40 Hz applied)')
+			ax_f2.set_xlabel('Frequency (Hz)')
+			plt.colorbar(im4, ax=ax_f2, fraction=0.046, pad=0.04)
+			plt.tight_layout(); plt.show()
+		except Exception as e:
+			print(f"Warning: additional signal overviews failed: {e}")
+
+		# MNE-style plots similar to the reference (scrolling raw and PSDs)
+		try:
+			# Reload continuous raw and its filtered version
+			cont_raw = self._load_raw(data['subject_id'])
+			cont_raw.load_data()
+			filt_raw = cont_raw.copy()
+			filt_raw = self._preprocess(filt_raw)
+			# Scrolling raw viewer (10s window) - block until user closes
+			cont_raw.plot(duration=10.0, n_channels=min(64, len(cont_raw.ch_names)),
+						scalings='auto', title='EEG (64 channels) - Raw', block=True)
+			# PSD raw (up to 80 Hz) - block
+			cont_raw.plot_psd(fmax=80.0, average=True, spatial_colors=True, show=True, sphere=None)
+			# PSD filtered (up to 80 Hz) - block
+			filt_raw.plot_psd(fmax=80.0, average=True, spatial_colors=True, show=True, sphere=None)
+			# Ensure blocking behavior regardless of backend
+			plt.show(block=True)
+		except Exception as e:
+			print(f"Warning: MNE-style plots failed: {e}")
 
 
