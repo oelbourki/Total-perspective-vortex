@@ -44,7 +44,7 @@ class SimulatedRealTimePredictor:
             }
             self.predictions.append(rec)
             # print(f"epoch {epoch_idx:02d}: pred={rec['prediction']} true={rec['true_label']} time={elapsed:.3f}s within_2s={rec['within_2s']}")
-            print(f"epoch {epoch_idx:02d}:        [{rec['prediction']}]    [{rec['true_label']}] equal? {rec['prediction'] == rec['true_label']}")
+            print(f"epoch {epoch_idx:02d}:        [{rec['prediction']}]    [{rec['true_label']}] equal? {rec['prediction'] == rec['true_label']}    time={elapsed:.3f}s     within_2s={rec['within_2s']}")
             accs.append(rec['prediction'] == rec['true_label'])
             epoch_idx += 1
             time.sleep(epoch_interval)
