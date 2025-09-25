@@ -72,7 +72,7 @@ def run_aggregate(subject_ids: List[int], experiments: List[str], use_cv: bool =
 			pipeline = BCIPipeline(feature_extractor='bandpower', reducer='pca', classifier='svm', n_components=4, sfreq=data['sfreq'])
 			pipeline.fit(X, y)
 			if use_cv:
-				scores = pipeline.cross_validate(X, y, cv=5)
+				scores = pipeline.cross_validate(X, y, cv=5, n_jobs=int(getattr(args, 'jobs', 1)))
 				acc = float(scores.mean())
 			else:
 				acc = float(pipeline.score(X, y))
@@ -103,6 +103,8 @@ def parse_args(argv: List[str]) -> argparse.Namespace:
 	parser.add_argument('--cv', action='store_true', help='Use CV for aggregate scoring (never-learned data)')
 	parser.add_argument('--tune', action='store_true', help='Run hyperparameter tuning (grid search)')
 	parser.add_argument('--quiet-mne', action='store_true', help='Hide MNE loading/filtering logs')
+	parser.add_argument('--jobs', type=int, default=24, help='Parallel jobs for cross-validation')
+	parser.add_argument('--pipelines', nargs='*', default=None, help='Pipeline presets to evaluate (e.g., pca_svm pca_lda rf)')
 	return parser.parse_args(argv)
 
 
@@ -113,6 +115,31 @@ def main(argv: List[str]) -> int:
 		mne.set_log_level('ERROR')
 	if args.subject is not None and args.experiment and args.mode:
 		if args.mode == 'train':
+			# Optional: evaluate multiple pipeline presets
+			if getattr(args, 'pipelines', None):
+				data = DataProcessor().load_subject(args.subject, args.experiment)
+				X, y = data['X'], data['y']
+				presets = []
+				for name in args.pipelines:
+					if name == 'pca_svm':
+						presets.append(('pca_svm', dict(feature_extractor='bandpower', reducer='pca', classifier='svm')))
+					elif name == 'pca_lda':
+						presets.append(('pca_lda', dict(feature_extractor='bandpower', reducer='pca', classifier='lda')))
+					elif name in ('pca_rf', 'rf'):
+						presets.append(('pca_rf', dict(feature_extractor='bandpower', reducer='pca', classifier='random_forest')))
+					else:
+						print(f"Unknown pipeline preset: {name}")
+				results = {}
+				for pname, cfg in presets:
+					pl = BCIPipeline(**cfg, n_components=4, sfreq=float(data['sfreq']))
+					pl.fit(X, y)
+					scores = pl.cross_validate(X, y, cv=5, n_jobs=int(getattr(args, 'jobs', 1)))
+					results[pname] = float(scores.mean())
+				print("\nPipeline CV means:")
+				for k, v in results.items():
+					print(f"{k}: {v:.4f}")
+				return 0
+			# Standard single-pipeline training
 			run_train(args.subject, args.experiment, visualize=bool(getattr(args, 'visualize', False)))
 			return 0
 		elif args.mode == 'predict':

@@ -75,11 +75,11 @@ class BCIPipeline:
 			raise ValueError("Pipeline must be fitted before scoring")
 		return float(self._pipeline.score(X, y))
 
-	def cross_validate(self, X: np.ndarray, y: np.ndarray, cv: int = 5) -> np.ndarray:
+	def cross_validate(self, X: np.ndarray, y: np.ndarray, cv: int = 5, n_jobs: int = None) -> np.ndarray:
 		if not self._fitted:
 			raise ValueError("Pipeline must be fitted before cross-validation")
 		splitter = ShuffleSplit(n_splits=cv, test_size=0.2, random_state=42)
-		return cross_val_score(self._pipeline, X, y, cv=splitter, scoring='accuracy')
+		return cross_val_score(self._pipeline, X, y, cv=splitter, scoring='accuracy', n_jobs=n_jobs)
 
 	def save(self, path: str) -> None:
 		if not self._fitted:
