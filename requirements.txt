@@ -1,0 +1,13 @@
+# Core dependencies for vortexm BCI toolkit
+numpy>=1.21.0,<2.0.0
+scipy>=1.7.0,<2.0.0
+scikit-learn>=1.0.0,<2.0.0
+matplotlib>=3.5.0,<4.0.0
+mne>=1.0.0,<2.0.0
+joblib>=1.1.0,<2.0.0
+
+# Optional dependencies for advanced features
+PyWavelets>=1.3.0,<2.0.0  # For wavelet-based feature extraction
+moabb>=0.4.0,<1.0.0       # For BNCI2014-001 dataset support
+tensorflow>=2.10.0,<2.16.0  # For deep learning models (compatible with Python 3.10)
+
