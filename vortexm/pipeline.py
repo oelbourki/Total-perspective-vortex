@@ -30,6 +30,12 @@ class BCIPipeline:
 		self._fitted: bool = False
 
 	def _build(self) -> Pipeline:
+		if self.reducer == 'csp':
+			# CSP needs the raw epochs (n_epochs, n_channels, n_times), and gives log-variance features itself
+			return Pipeline([
+				("dimensionality_reducer", CustomCSP(n_components=self.n_components)),
+				("classifier", get_classifier(self.classifier)),
+			])
 		steps = []
 		if self.use_advanced_features or self.feature_extractor == 'advanced':
 			feat = WaveletFeatureExtractor(sfreq=self.sfreq, use_wavelets=True, use_statistics=True)
@@ -40,9 +46,6 @@ class BCIPipeline:
 		steps.append(("feature_extractor", feat))
 		steps.append(("scaler", StandardScaler()))
 		if self.reducer == 'pca':
-			reducer = CustomPCA(n_components=self.n_components)
-		elif self.reducer == 'csp':
-			# For simplicity, apply PCA on 2D features, CSP reserved for 3D inputs pipelines
 			reducer = CustomPCA(n_components=self.n_components)
 		else:
 			raise ValueError(f"Unknown reducer: {self.reducer}")
@@ -74,11 +77,10 @@ class BCIPipeline:
 	def cross_validate(self, X: np.ndarray, y: np.ndarray, cv: int = 10, n_jobs: int = None) -> np.ndarray:
 		"""
 		Perform cross-validation on a fresh (unfitted) clone of this configuration.
-		Uses GroupKFold to treat each epoch as a group, preventing temporal leakage.
-		This is the recommended approach for EEG/BCI data.
+		Every epoch is tested by a model that was not trained on it. Each epoch is its own
+		group, so epochs of the same recording can be in both the training and the test folds.
 		"""
 		estimator = self._build()
-		# Create groups: each epoch gets a unique group ID to prevent temporal leakage
 		groups = np.arange(len(X))
 		splitter = GroupKFold(n_splits=cv)
 		return cross_val_score(estimator, X, y, groups=groups, cv=splitter, scoring='accuracy', n_jobs=n_jobs)

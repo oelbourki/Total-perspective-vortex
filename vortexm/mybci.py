@@ -16,6 +16,7 @@ from vortexm.data import DataProcessor
 from vortexm.pipeline import BCIPipeline
 from vortexm.realtime import SimulatedRealTimePredictor
 from vortexm.hyperparameter_tuner import tune
+from vortexm.report import save_results
 
 
 
@@ -55,7 +56,7 @@ def run_predict(subject_id: int, experiment_key: str, realtime: bool = False, vi
 		for i in range(len(y)):
 			print(f"epoch {i:02d}:        [{int(preds[i])}]    [{int(y[i])}] equal? {bool(correct[i])}")
 		acc = correct.mean()
-		print(f"Accuracy: {acc:.4f}")
+		print(f"Accuracy on the training epochs: {acc:.4f} (use train mode for the cross-validated score)")
 	if realtime:
 		print("\nRunning real-time simulation...")
 		rtp = SimulatedRealTimePredictor(pipeline, DataProcessor(dataset=dataset), subject_id, experiment_key)
@@ -64,7 +65,7 @@ def run_predict(subject_id: int, experiment_key: str, realtime: bool = False, vi
 
 def run_aggregate(subject_ids: List[int], experiments: List[str],
 				  feature_extractor: str = 'bandpower', reducer: str = 'pca', classifier: str = 'svm',
-				  n_components: int = 4, jobs: int = 1, cv_folds: int = 10, dataset: str = 'eegbci', cv: bool = False) -> Dict[str, float]:
+				  n_components: int = 4, jobs: int = 1, cv_folds: int = 10, dataset: str = 'eegbci') -> Dict[str, float]:
 	dp = DataProcessor(dataset=dataset)
 	results: Dict[str, List[float]] = {exp: [] for exp in experiments}
 	for exp in experiments:
@@ -72,6 +73,7 @@ def run_aggregate(subject_ids: List[int], experiments: List[str],
 			try:
 				data = dp.load_subject(sid, exp)
 			except Exception as e:
+				print(f"experiment {exp}: subject {sid:03d}: skipped ({e})")
 				continue
 			X, y = data['X'], data['y']
 			pipeline = BCIPipeline(
@@ -82,13 +84,8 @@ def run_aggregate(subject_ids: List[int], experiments: List[str],
 				sfreq=data['sfreq'],
 				use_advanced_features=(feature_extractor == 'advanced')
 			)
-			# Always evaluate with CV to avoid leakage
-			scores = pipeline.cross_validate(X, y, cv=cv_folds, n_jobs=jobs)
-			if cv:
-				acc = float(scores.mean())
-			else:
-				pipeline.fit(X, y)
-				acc = float(pipeline.score(X, y))
+			# Scoring on the training epochs would reward overfitting, so only use held-out folds
+			acc = float(pipeline.cross_validate(X, y, cv=cv_folds, n_jobs=jobs).mean())
 			print(f"experiment {exp}: subject {sid:03d}: accuracy = {acc:.4f}")
 			results[exp].append(acc)
 	# Means per experiment
@@ -111,7 +108,7 @@ def parse_args(argv: List[str]) -> argparse.Namespace:
 	parser.add_argument('mode', nargs='?')
 	parser.add_argument('--realtime', action='store_true', help='Simulate real-time prediction')
 	parser.add_argument('--visualize', action='store_true', help='Visualize raw vs filtered and PSD')
-	parser.add_argument('--cv', action='store_true', help='Use CV for aggregate scoring (deprecated, CV is now always used)')
+	parser.add_argument('--cv', action='store_true', help='Kept for old commands: cross-validation is always used')
 	parser.add_argument('--cv-folds', type=int, default=10, help='Number of CV folds (default: 10)')
 	parser.add_argument('--tune', action='store_true', help='Run hyperparameter tuning (grid search)')
 	parser.add_argument('--quiet-mne', action='store_true', help='Hide MNE loading/filtering logs')
@@ -176,6 +173,10 @@ def main(argv: List[str]) -> int:
 				args.experiment,
 				realtime=bool(getattr(args, 'realtime', False)),
 				visualize=bool(getattr(args, 'visualize', False)),
+				feature_extractor=args.feature_extractor,
+				reducer=args.reducer,
+				classifier=args.classifier,
+				n_components=args.n_components,
 				dataset=str(getattr(args, 'dataset', 'eegbci')),
 			)
 			return 0
@@ -216,7 +217,7 @@ def main(argv: List[str]) -> int:
 		subject_ids = list(range(1, 10))  # BNCI2014-001 has only 9 subjects
 	else:
 		raise ValueError(f"Unknown dataset: {args.dataset}")
-	run_aggregate(
+	results = run_aggregate(
 		subject_ids,
 		experiments,
 		feature_extractor=str(getattr(args, 'feature_extractor', 'bandpower')),
@@ -225,8 +226,11 @@ def main(argv: List[str]) -> int:
 		n_components=int(getattr(args, 'n_components', 4)),
 		jobs=int(getattr(args, 'jobs', 20)),
 		dataset=str(getattr(args, 'dataset', 'eegbci')),
-		cv=bool(getattr(args, 'cv', False)),
+		cv_folds=args.cv_folds,
 	)
+	if results:
+		for path in save_results(results, args.dataset, f"{args.reducer} + {args.classifier}"):
+			print(f"Saved {path}")
 	return 0
 
 

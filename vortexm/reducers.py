@@ -69,16 +69,13 @@ class CustomCSP(BaseEstimator, TransformerMixin):
 		return (Z - self.mean_) / self.std_
 
 	def _class_covariances(self, X: np.ndarray, y: np.ndarray, classes: np.ndarray) -> np.ndarray:
-		n_epochs, n_channels, n_times = X.shape
 		covs = []
 		for c in classes:
 			class_data = X[y == c]
 			epoch_covs = []
 			for epoch in class_data:
-				epoch_2d = epoch.reshape(n_channels, n_times)
-			# Here samples are time points (columns), features are channels (rows)
-			cov = _covariance_matrix(epoch_2d, samples_in_rows=False)
-			epoch_covs.append(cov)
+				# Samples are time points (columns), features are channels (rows)
+				epoch_covs.append(_covariance_matrix(epoch, samples_in_rows=False))
 			covs.append(np.mean(epoch_covs, axis=0))
 		return np.array(covs)
 
@@ -93,11 +90,12 @@ class CustomCSP(BaseEstimator, TransformerMixin):
 		filters = []
 		for i in range(n_classes):
 			for j in range(i + 1, n_classes):
-				vals_ij, vecs_ij = linalg.eig(transformed[i], transformed[i] + transformed[j])
-				order = np.argsort(vals_ij)[::-1]
-				vecs_ij = vecs_ij[:, order]
+				# Both matrices are symmetric, so eigh gives real, sorted eigenvalues
+				vals_ij, vecs_ij = linalg.eigh(transformed[i], transformed[i] + transformed[j])
+				# The most discriminative filters are at both ends of the spectrum
+				order = np.argsort(np.abs(vals_ij - 0.5))[::-1]
 				k = max(1, self.n_components // (n_classes * (n_classes - 1) // 2))
-				Fij = np.dot(W.T, vecs_ij[:, :k])
+				Fij = np.dot(W.T, vecs_ij[:, order[:k]])
 				filters.append(Fij)
 		if not filters:
 			return np.eye(n_channels, min(self.n_components, n_channels))
